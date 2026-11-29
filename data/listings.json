@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28T16:44+01:00",
+ "bijgewerkt": "2026-11-29T16:45+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,65 @@
  ],
  "nieuw": [
   {
+   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/dab191e8/elizabeth-cady-stantonplein",
+   "titel": "Appartement Elizabeth Cady Stantonplein 909",
+   "sub": "1102 BL Amsterdam (Amsterdamse Poort e.o.)",
+   "huur": 799.0,
+   "m2": "27 m²",
+   "interieur": "Gestoffeerd",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "bron": "Pararius",
+   "gevonden": "2026-11-29T16:45+01:00",
+   "geo": {
+    "lat": 52.31568,
+    "lon": 4.95228,
+    "match": "Elizabeth Cady Stantonplein 909, 1102BL Amsterdam",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 11.9,
+    "km": 15.8,
+    "min": 17,
+    "min_spits": 23,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 799.0,
+    "service": null,
+    "borg": 799.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1598.0,
+    "eerste_betaling": 1598.0,
+    "eerste_betaling_max": 2397.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 27,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "F-buurt",
+    "gemeente": "Amsterdam",
+    "lbm": 3.84,
+    "klasse": 4,
+    "onv": 2,
+    "soc": 3
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.84,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/7da5c16e/heemskerckstraat",
    "titel": "Appartement Heemskerckstraat 17 kamer 5",
    "sub": "2518 EH Den Haag (Zeeheldenkwartier)",
@@ -1082,7 +1141,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-28T16:44+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.3688,
     "lon": 4.94648,
@@ -1485,7 +1544,7 @@
    "lbm": 4.18,
    "lbm_klasse": "Goed",
    "review": "Buurt Zuidwal ('s-Gravenhage): Leefbaarometer Goed (4,18) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-28T16:44+01:00"
+   "gezien": "2026-11-29T16:45+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/amsterdam-1093kl-1-57-polderweg-d3481a4d55062ff613ee81d5271c9572/",
@@ -1601,7 +1660,7 @@
    "lbm": 4.16,
    "lbm_klasse": "Goed",
    "review": "Buurt Weespertrekvaart (Amsterdam): Leefbaarometer Goed (4,16) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-28T16:44+01:00"
+   "gezien": "2026-11-29T16:45+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/26e0bfc7/bredestraat",
@@ -1972,7 +2031,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-26T18:10+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.43536,
     "lon": 4.82003,
@@ -2136,7 +2195,8 @@
    "verdict_auto": true,
    "lbm": 3.91,
    "lbm_klasse": "Zwak",
-   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-11-29T16:45+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/bda75e30/van-boecopkade",
@@ -2327,7 +2387,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-25T18:29+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.31617,
     "lon": 4.95226,
@@ -2385,7 +2445,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-25T18:29+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.31585,
     "lon": 4.95233,
@@ -2503,7 +2563,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-24T19:02+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.31582,
     "lon": 4.95259,
@@ -3149,7 +3209,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-20T08:50+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.44657,
     "lon": 4.84374,
@@ -3861,7 +3921,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-18T16:53+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.3158,
     "lon": 4.95249,
@@ -4630,7 +4690,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.31572,
     "lon": 4.95236,
@@ -5976,7 +6036,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-14T08:51+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.31582,
     "lon": 4.95259,
@@ -6854,7 +6914,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-11T15:37+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 52.31573,
     "lon": 4.95238,
@@ -7670,7 +7730,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-24T09:02+01:00",
+   "gezien": "2026-11-29T16:45+01:00",
    "geo": {
     "lat": 51.99736,
     "lon": 4.35413,
@@ -9698,104 +9758,46 @@
    "lbm_klasse": "Zwak",
    "review": "Buurt Cronestein (Leiden): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
    "gezien": "2026-11-09T08:50+01:00"
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/leiden-2321kv-425-omegaplantsoen-f37d9077c408b085ca5e20e6bd37ab68/",
-   "titel": "Appartement Omegaplantsoen 425",
-   "sub": "2321KV Leiden",
-   "huur": 1050.0,
-   "m2": "49 m²",
-   "interieur": "",
-   "plaats": "Leiden",
-   "regio": "Zuid-Holland",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-06T08:50+01:00",
-   "geo": {
-    "lat": 52.14463,
-    "lon": 4.49239,
-    "match": "Omegaplantsoen 425, 2321KV Leiden",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 25.5,
-    "km": 31.9,
-    "min": 28,
-    "min_spits": 37,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1050.0,
-    "service": 48.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1098.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 0,
-    "m2": 48,
-    "kamers_geschat": true
-   },
-   "buurt": {
-    "naam": "Cronestein",
-    "gemeente": "Leiden",
-    "lbm": 3.89,
-    "klasse": 4,
-    "onv": 4,
-    "soc": 4
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.89,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Cronestein (Leiden): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-06T15:28+01:00"
   }
  ],
  "refresh": {
-  "tijd": "2026-11-28T16:44+01:00",
-  "toegevoegd": 3,
+  "tijd": "2026-11-29T16:45+01:00",
+  "toegevoegd": 1,
   "log": [
-   "Pararius rotterdam: 30",
-   "Pararius den-haag: 30",
+   "Pararius rotterdam: 0",
+   "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
-   "Pararius voorburg: 27",
+   "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
-   "Pararius delft: 0",
+   "Pararius delft: 2",
    "Pararius schiedam: 0",
-   "Pararius vlaardingen: 29",
-   "Pararius zoetermeer: 1",
-   "Pararius leiden: 3",
+   "Pararius vlaardingen: 0",
+   "Pararius zoetermeer: 0",
+   "Pararius leiden: 0",
    "Pararius dordrecht: 0",
    "Pararius capelle-aan-den-ijssel: 0",
-   "Pararius barendrecht: 29",
+   "Pararius barendrecht: 0",
    "Pararius gouda: 0",
    "Pararius alphen-aan-den-rijn: 0",
    "Pararius utrecht: 0",
-   "Pararius nieuwegein: 21",
+   "Pararius nieuwegein: 0",
    "Pararius houten: 0",
-   "Pararius zeist: 21",
+   "Pararius zeist: 0",
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
-   "Pararius spijkenisse: 1",
+   "Pararius spijkenisse: 0",
    "Pararius amsterdam: 0",
-   "Pararius amstelveen: 22",
+   "Pararius amstelveen: 0",
    "Pararius diemen: 0",
    "Pararius duivendrecht: 0",
-   "Pararius ouderkerk-aan-de-amstel: 27",
+   "Pararius ouderkerk-aan-de-amstel: 0",
    "Pararius weesp: 0",
-   "Pararius hoofddorp: 22",
+   "Pararius hoofddorp: 0",
    "Pararius nieuw-vennep: 0",
    "Pararius badhoevedorp: 0",
    "Pararius haarlem: 0",
    "Pararius heemstede: 0",
-   "Pararius zaandam: 3",
+   "Pararius zaandam: 0",
    "Pararius koog-aan-de-zaan: 18",
    "Pararius purmerend: 0",
    "Pararius landsmeer: 0",
@@ -9804,10 +9806,10 @@
    "Pararius abcoude: 0",
    "Pararius muiden: 0",
    "Pararius hilversum: 0",
-   "Pararius bussum: 25",
-   "Pararius naarden: 24",
+   "Pararius bussum: 0",
+   "Pararius naarden: 0",
    "ikwilhuren: 33 in regio",
-   "verrijkt: 3 (bestemming Fokkerweg 300, Oude Meer)"
+   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
