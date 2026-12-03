@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02T04:14+01:00",
+ "bijgewerkt": "2026-12-03T08:58+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,291 @@
  ],
  "nieuw": [
   {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-496-delflandplein-69cf58524823cb283fd42c570d1fa694/",
+   "titel": "Appartement Delflandplein 496",
+   "sub": "2624GD Delft",
+   "huur": 1033.0,
+   "m2": "43 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-03T08:58+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 496, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1033.0,
+    "service": 104.83,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1137.83
+   },
+   "ruimte": {
+    "kamers": 2,
+    "slaapkamers": 1,
+    "m2": 43,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-52-delflandplein-a9e2dee016556730572a3b81d6fb0460/",
+   "titel": "Appartement Delflandplein 52",
+   "sub": "2624GD Delft",
+   "huur": 29.5,
+   "m2": "36 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-03T08:58+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 52, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 29.5,
+    "service": 70.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 99.5
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 36,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-382-delflandplein-f5a24f465b4c85c0cb7e21710773b030/",
+   "titel": "Appartement Delflandplein 382",
+   "sub": "2624GD Delft",
+   "huur": 881.0,
+   "m2": "35 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-03T08:58+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 382, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 881.0,
+    "service": 98.06,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 979.06
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 35,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-126-delflandplein-3ba3fd0400841a11b063aeb9a99f55d5/",
+   "titel": "Appartement Delflandplein 126",
+   "sub": "2624GD Delft",
+   "huur": 1098.0,
+   "m2": "55 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-03T08:58+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 126, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1098.0,
+    "service": 114.69,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1212.69
+   },
+   "ruimte": {
+    "kamers": 2,
+    "slaapkamers": 1,
+    "m2": 55,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/leiden-2321ks-295-betaplein-a8ea2b0466e01ceef148629392e4f318/",
+   "titel": "Appartement Betaplein 295",
+   "sub": "2321KS Leiden",
+   "huur": 1059.0,
+   "m2": "46 m²",
+   "interieur": "",
+   "plaats": "Leiden",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-03T08:58+01:00",
+   "geo": {
+    "lat": 52.14543,
+    "lon": 4.4928,
+    "match": "Bètaplein 295, 2321KS Leiden",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 25.5,
+    "km": 32.0,
+    "min": 28,
+    "min_spits": 38,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1059.0,
+    "service": 45.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1104.0
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 46,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Cronestein",
+    "gemeente": "Leiden",
+    "lbm": 3.89,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.89,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Cronestein (Leiden): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://www.pararius.nl/appartement-te-huur/utrecht/181cec55/pahud-de-mortangesdreef",
    "titel": "Appartement Pahud de Mortangesdreef",
    "sub": "3562 AE Utrecht (Neckardreef en omgeving)",
@@ -1069,7 +1354,8 @@
    "verdict_auto": true,
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
-   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f158ccd1/august-allebeplein",
@@ -1128,7 +1414,8 @@
    "verdict_auto": true,
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f53e6727/august-allebeplein",
@@ -1187,7 +1474,8 @@
    "verdict_auto": true,
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/2bf20ef5/august-allebeplein",
@@ -1244,7 +1532,8 @@
    "verdict_auto": true,
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/3b04a939/august-allebeplein",
@@ -1303,7 +1592,8 @@
    "verdict_auto": true,
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/76493911/elizabeth-cady-stantonplein",
@@ -1362,7 +1652,8 @@
    "verdict_auto": true,
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
-   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/17be8583/elizabeth-cady-stantonplein",
@@ -1421,7 +1712,8 @@
    "verdict_auto": true,
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
-   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/utrecht-3534bm-34-tussenbusstraat-29eefaacb86855772b921890f67b1841/",
@@ -1478,7 +1770,8 @@
    "verdict_auto": true,
    "lbm": 4.13,
    "lbm_klasse": "Goed",
-   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/aalsmeer-1431me-23-anthony-godinweg-fd802cf45f590707f726865f2b5f1181/",
@@ -1535,7 +1828,8 @@
    "verdict_auto": true,
    "lbm": 4.08,
    "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Stommeer (Aalsmeer): Leefbaarometer Ruim voldoende (4,08) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Stommeer (Aalsmeer): Leefbaarometer Ruim voldoende (4,08) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rijswijk/16468150/prinses-alexia-promenade",
@@ -2121,7 +2415,7 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-02T04:14+01:00"
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/7da5c16e/heemskerckstraat",
@@ -2240,7 +2534,7 @@
    "lbm": 4.07,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Rivierenbuurt-Zuid (Sliedrecht): Leefbaarometer Ruim voldoende (4,07) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-30T20:35+01:00"
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/ef536fd5/cruquiusweg",
@@ -2313,7 +2607,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-27T17:53+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.91368,
     "lon": 4.40054,
@@ -2373,7 +2667,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-27T17:53+01:00",
-   "gezien": "2026-11-30T20:35+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.94343,
     "lon": 4.53765,
@@ -2431,7 +2725,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-27T17:53+01:00",
-   "gezien": "2026-11-30T20:35+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.94376,
     "lon": 4.53733,
@@ -2491,7 +2785,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-27T17:53+01:00",
-   "gezien": "2026-11-30T20:35+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.92722,
     "lon": 4.50168,
@@ -2832,7 +3126,7 @@
    "lbm": 4.21,
    "lbm_klasse": "Zeer goed",
    "review": "Buurt Stadsdriehoek (Rotterdam): Leefbaarometer Zeer goed (4,21) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-30T20:35+01:00"
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/05f07f91/paul-krugerlaan",
@@ -2952,7 +3246,7 @@
    "lbm": 4.21,
    "lbm_klasse": "Zeer goed",
    "review": "Buurt Stadsdriehoek (Rotterdam): Leefbaarometer Zeer goed (4,21) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-30T20:35+01:00"
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/64e09c6a/oostzeedijk",
@@ -3012,7 +3306,7 @@
    "lbm": 4.14,
    "lbm_klasse": "Goed",
    "review": "Buurt Struisenburg (Rotterdam): Leefbaarometer Goed (4,14) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-30T20:35+01:00"
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/c7955619/admiraliteitsstraat",
@@ -3070,7 +3364,7 @@
    "lbm": 4.14,
    "lbm_klasse": "Goed",
    "review": "Buurt Struisenburg (Rotterdam): Leefbaarometer Goed (4,14) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-30T20:35+01:00"
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/alphen-aan-den-rijn/df7ca70a/bosparkweg",
@@ -3083,7 +3377,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-26T18:10+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.13087,
     "lon": 4.65328,
@@ -3143,7 +3437,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-26T18:10+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.43536,
     "lon": 4.82003,
@@ -3203,7 +3497,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-26T18:10+01:00",
-   "gezien": "2026-11-27T17:53+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.36941,
     "lon": 4.93896,
@@ -3441,7 +3735,7 @@
    "regio": "Utrecht",
    "bron": "Pararius",
    "gevonden": "2026-11-25T18:29+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.09249,
     "lon": 5.08905,
@@ -3499,7 +3793,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-25T18:29+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.31617,
     "lon": 4.95226,
@@ -3557,7 +3851,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-25T18:29+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.31585,
     "lon": 4.95233,
@@ -3675,7 +3969,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-24T19:02+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.31582,
     "lon": 4.95259,
@@ -3791,7 +4085,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-24T09:02+01:00",
-   "gezien": "2026-11-27T17:53+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.89354,
     "lon": 4.47034,
@@ -3849,7 +4143,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-24T09:02+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.13087,
     "lon": 4.65328,
@@ -3967,7 +4261,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-20T16:40+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.93235,
     "lon": 4.48044,
@@ -4261,7 +4555,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-20T08:50+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.93727,
     "lon": 4.47686,
@@ -4321,7 +4615,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-20T08:50+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.44657,
     "lon": 4.84374,
@@ -5033,7 +5327,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-18T16:53+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.3158,
     "lon": 4.95249,
@@ -5386,7 +5680,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.93546,
     "lon": 4.46805,
@@ -5742,7 +6036,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.22507,
     "lon": 5.16772,
@@ -5802,7 +6096,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.31572,
     "lon": 4.95236,
@@ -6270,7 +6564,7 @@
    "regio": "Utrecht",
    "bron": "Pararius",
    "gevonden": "2026-11-17T08:57+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.09418,
     "lon": 5.09552,
@@ -6377,7 +6671,7 @@
    "lbm": 4.27,
    "lbm_klasse": "Uitstekend",
    "review": "Buurt Vogelenbuurt (Utrecht): Leefbaarometer Uitstekend (4,27) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-02T04:14+01:00"
+   "gezien": "2026-12-03T08:58+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/delft-2624gd-48-delflandplein-e2e914ae4c1ca3a975a629208d603347/",
@@ -6564,7 +6858,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-15T08:52+01:00",
-   "gezien": "2026-11-24T19:02+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.9176,
     "lon": 4.45717,
@@ -7148,7 +7442,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-14T08:51+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.31582,
     "lon": 4.95259,
@@ -7618,7 +7912,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-12T08:52+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 51.87372,
     "lon": 4.51617,
@@ -8026,7 +8320,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-11T15:37+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-03T08:58+01:00",
    "geo": {
     "lat": 52.31573,
     "lon": 4.95238,
@@ -9474,333 +9768,43 @@
    "lbm": 4.13,
    "lbm_klasse": "Goed",
    "review": "Buurt Stationsbuurt (Delft): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/delft/11d78095/houttuinen",
-   "titel": "Appartement Houttuinen",
-   "sub": "2611 DX Delft (Stationsbuurt)",
-   "huur": 1080.0,
-   "m2": "72 m²",
-   "interieur": "",
-   "plaats": "Delft",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-10T08:56+01:00",
-   "gezien": "2026-11-10T08:56+01:00",
-   "geo": {
-    "lat": 52.00576,
-    "lon": 4.35833,
-    "match": "Houttuinen, 2611DX Delft",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 42.8,
-    "km": 50.0,
-    "min": 42,
-    "min_spits": 57,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1080.0,
-    "service": null,
-    "borg": 1080.0,
-    "borg_bron": "advertentie (1× huur)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 2160.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 72,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Stationsbuurt",
-    "gemeente": "Delft",
-    "lbm": 4.13,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.13,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Stationsbuurt (Delft): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/delft/5d811669/houttuinen",
-   "titel": "Appartement Houttuinen",
-   "sub": "2611 DX Delft (Stationsbuurt)",
-   "huur": 1080.0,
-   "m2": "49 m²",
-   "interieur": "",
-   "plaats": "Delft",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-10T08:56+01:00",
-   "gezien": "2026-11-10T08:56+01:00",
-   "geo": {
-    "lat": 52.00576,
-    "lon": 4.35833,
-    "match": "Houttuinen, 2611DX Delft",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 42.8,
-    "km": 50.0,
-    "min": 42,
-    "min_spits": 57,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1080.0,
-    "service": null,
-    "borg": 1080.0,
-    "borg_bron": "advertentie (1× huur)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 2160.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 49,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Stationsbuurt",
-    "gemeente": "Delft",
-    "lbm": 4.13,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.13,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Stationsbuurt (Delft): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/delft/111d4e4d/houttuinen",
-   "titel": "Appartement Houttuinen",
-   "sub": "2611 DX Delft (Stationsbuurt)",
-   "huur": 1080.0,
-   "m2": "49 m²",
-   "interieur": "",
-   "plaats": "Delft",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-10T08:56+01:00",
-   "gezien": "2026-11-10T08:56+01:00",
-   "geo": {
-    "lat": 52.00576,
-    "lon": 4.35833,
-    "match": "Houttuinen, 2611DX Delft",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 42.8,
-    "km": 50.0,
-    "min": 42,
-    "min_spits": 57,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1080.0,
-    "service": null,
-    "borg": 1080.0,
-    "borg_bron": "advertentie (1× huur)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 2160.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 49,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Stationsbuurt",
-    "gemeente": "Delft",
-    "lbm": 4.13,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.13,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Stationsbuurt (Delft): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/delft/d5ea2311/houttuinen",
-   "titel": "Appartement Houttuinen",
-   "sub": "2611 DX Delft (Stationsbuurt)",
-   "huur": 1080.0,
-   "m2": "45 m²",
-   "interieur": "",
-   "plaats": "Delft",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-10T08:56+01:00",
-   "gezien": "2026-11-10T08:56+01:00",
-   "geo": {
-    "lat": 52.00576,
-    "lon": 4.35833,
-    "match": "Houttuinen, 2611DX Delft",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 42.8,
-    "km": 50.0,
-    "min": 42,
-    "min_spits": 57,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1080.0,
-    "service": null,
-    "borg": 1080.0,
-    "borg_bron": "advertentie (1× huur)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 2160.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 45,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Stationsbuurt",
-    "gemeente": "Delft",
-    "lbm": 4.13,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.13,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Stationsbuurt (Delft): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/delft/3913ba3b/houttuinen",
-   "titel": "Appartement Houttuinen",
-   "sub": "2611 DX Delft (Stationsbuurt)",
-   "huur": 1080.0,
-   "m2": "49 m²",
-   "interieur": "",
-   "plaats": "Delft",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-10T08:56+01:00",
-   "gezien": "2026-11-10T08:56+01:00",
-   "geo": {
-    "lat": 52.00576,
-    "lon": 4.35833,
-    "match": "Houttuinen, 2611DX Delft",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 42.8,
-    "km": 50.0,
-    "min": 42,
-    "min_spits": 57,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1080.0,
-    "service": null,
-    "borg": 1080.0,
-    "borg_bron": "advertentie (1× huur)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 2160.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 49,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Stationsbuurt",
-    "gemeente": "Delft",
-    "lbm": 4.13,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.13,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Stationsbuurt (Delft): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-02T04:14+01:00",
-  "toegevoegd": 10,
+  "tijd": "2026-12-03T08:58+01:00",
+  "toegevoegd": 5,
   "log": [
-   "Pararius rotterdam: 0",
+   "Pararius rotterdam: 30",
    "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
    "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
-   "Pararius delft: 2",
-   "Pararius schiedam: 3",
+   "Pararius delft: 0",
+   "Pararius schiedam: 0",
    "Pararius vlaardingen: 0",
-   "Pararius zoetermeer: 0",
+   "Pararius zoetermeer: 1",
    "Pararius leiden: 0",
    "Pararius dordrecht: 0",
    "Pararius capelle-aan-den-ijssel: 0",
-   "Pararius barendrecht: 0",
-   "Pararius gouda: 0",
+   "Pararius barendrecht: 28",
+   "Pararius gouda: 2",
    "Pararius alphen-aan-den-rijn: 0",
    "Pararius utrecht: 0",
-   "Pararius nieuwegein: 17",
+   "Pararius nieuwegein: 0",
    "Pararius houten: 0",
    "Pararius zeist: 0",
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
-   "Pararius amsterdam: 0",
-   "Pararius amstelveen: 0",
+   "Pararius amsterdam: 21",
+   "Pararius amstelveen: 26",
    "Pararius diemen: 0",
    "Pararius duivendrecht: 0",
    "Pararius ouderkerk-aan-de-amstel: 0",
    "Pararius weesp: 0",
    "Pararius hoofddorp: 0",
    "Pararius nieuw-vennep: 0",
-   "Pararius badhoevedorp: 28",
+   "Pararius badhoevedorp: 0",
    "Pararius haarlem: 0",
    "Pararius heemstede: 0",
    "Pararius zaandam: 0",
@@ -9809,13 +9813,13 @@
    "Pararius landsmeer: 0",
    "Pararius uithoorn: 0",
    "Pararius aalsmeer: 0",
-   "Pararius abcoude: 0",
-   "Pararius muiden: 0",
+   "Pararius abcoude: 29",
+   "Pararius muiden: 23",
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 30 in regio",
-   "verrijkt: 10 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 25 in regio",
+   "verrijkt: 5 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
