@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07T21:00+01:00",
+ "bijgewerkt": "2026-12-08T19:54+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,242 @@
  ],
  "nieuw": [
   {
+   "url": "https://www.pararius.nl/appartement-te-huur/den-haag/9e60e877/valkenboslaan",
+   "titel": "Appartement Valkenboslaan 102 C",
+   "sub": "2563 CN Den Haag (Valkenboskwartier)",
+   "huur": 886.0,
+   "m2": "26 m²",
+   "interieur": "Gestoffeerd",
+   "plaats": "Den Haag",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-08T19:54+01:00",
+   "geo": {
+    "lat": 52.07522,
+    "lon": 4.27547,
+    "match": "Valkenboslaan 102C, 2563CN 's-Gravenhage",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 42.0,
+    "km": 49.4,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 886.0,
+    "service": null,
+    "borg": 886.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1772.0,
+    "eerste_betaling": 1772.0,
+    "eerste_betaling_max": 2658.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 26,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Valkenboskwartier",
+    "gemeente": "'s-Gravenhage",
+    "lbm": 4.23,
+    "klasse": 8,
+    "onv": 3,
+    "soc": 3
+   },
+   "verdict": "aanrader",
+   "verdict_auto": true,
+   "lbm": 4.23,
+   "lbm_klasse": "Zeer goed",
+   "review": "Buurt Valkenboskwartier ('s-Gravenhage): Leefbaarometer Zeer goed (4,23) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/leiden/2cef9677/sint-aagtenstraat",
+   "titel": "Appartement Sint Aagtenstraat",
+   "sub": "2312 CA Leiden (d'Oude Morsch)",
+   "huur": 958.0,
+   "m2": "27 m²",
+   "interieur": "Gemeubileerd",
+   "plaats": "Leiden",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-08T19:54+01:00",
+   "geo": {
+    "lat": 52.16324,
+    "lon": 4.48518,
+    "match": "Sint Aagtenstraat, 2312CA Leiden",
+    "nauwkeurig": "postcode"
+   },
+   "rit": {
+    "hemelsbreed_km": 24.7,
+    "km": 28.7,
+    "min": 29,
+    "min_spits": 39,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 958.0,
+    "service": null,
+    "borg": 958.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1916.0,
+    "eerste_betaling": 1916.0,
+    "eerste_betaling_max": 2874.0
+   },
+   "ruimte": {
+    "kamers": 2,
+    "slaapkamers": 1,
+    "m2": 27,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "d'Oude Morsch",
+    "gemeente": "Leiden",
+    "lbm": 4.19,
+    "klasse": 7,
+    "onv": 3,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.19,
+   "lbm_klasse": "Goed",
+   "review": "Buurt d'Oude Morsch (Leiden): Leefbaarometer Goed (4,19) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/schiedam/48fb25a8/rembrandtlaan",
+   "titel": "Appartement Rembrandtlaan 112 B",
+   "sub": "3117 VS Schiedam (Schrijversbuurt)",
+   "huur": 974.0,
+   "m2": "61 m²",
+   "interieur": "Kaal",
+   "plaats": "Schiedam",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-08T19:54+01:00",
+   "geo": {
+    "lat": 51.9149,
+    "lon": 4.38561,
+    "match": "Rembrandtlaan 112B, 3117VS Schiedam",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 49.7,
+    "km": 60.5,
+    "min": 49,
+    "min_spits": 67,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 974.0,
+    "service": null,
+    "borg": 974.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1948.0,
+    "eerste_betaling": 1948.0,
+    "eerste_betaling_max": 2922.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 61,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Schrijversbuurt",
+    "gemeente": "Schiedam",
+    "lbm": 4.01,
+    "klasse": 6,
+    "onv": 3,
+    "soc": 3
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.01,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Schrijversbuurt (Schiedam): Leefbaarometer Ruim voldoende (4,01) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/rijswijk/7006c001/steenvoordelaan",
+   "titel": "Appartement Steenvoordelaan 198",
+   "sub": "2284 EC Rijswijk (Kleurenbuurt)",
+   "huur": 1036.0,
+   "m2": "96 m²",
+   "interieur": "",
+   "plaats": "Rijswijk",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-08T19:54+01:00",
+   "geo": {
+    "lat": 52.04213,
+    "lon": 4.31207,
+    "match": "Steenvoordelaan 198, 2284EC Rijswijk",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 42.3,
+    "km": 47.0,
+    "min": 40,
+    "min_spits": 54,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1036.0,
+    "service": null,
+    "borg": 1036.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2072.0,
+    "eerste_betaling": 2072.0,
+    "eerste_betaling_max": 3108.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 96,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Kleurenbuurt",
+    "gemeente": "Rijswijk (ZH.)",
+    "lbm": 4.05,
+    "klasse": 6,
+    "onv": 4,
+    "soc": 3
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.05,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Kleurenbuurt (Rijswijk (ZH.)): Leefbaarometer Ruim voldoende (4,05) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://www.pararius.nl/appartement-te-huur/leiden/849af7f3/formosastraat",
    "titel": "Appartement Formosastraat",
    "sub": "2315 GT Leiden (De Kooi)",
@@ -1067,7 +1303,8 @@
    "verdict_auto": true,
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Hollandiabuurt (Schiedam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Hollandiabuurt (Schiedam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-08T19:54+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/den-haag-2512bl-1-d-1-paviljoensgracht-3469a44ad64341c31c274cc5e65d41c0/",
@@ -1124,7 +1361,8 @@
    "verdict_auto": true,
    "lbm": 4.18,
    "lbm_klasse": "Goed",
-   "review": "Buurt Zuidwal ('s-Gravenhage): Leefbaarometer Goed (4,18) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Zuidwal ('s-Gravenhage): Leefbaarometer Goed (4,18) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-08T19:54+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/ba6a0a56/adriaen-van-der-doeslaan",
@@ -1242,7 +1480,8 @@
    "verdict_auto": true,
    "lbm": 3.75,
    "lbm_klasse": "Ruim onvoldoende",
-   "review": "Buurt Oud Mathenesse (Rotterdam): Leefbaarometer Ruim onvoldoende (3,75) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Oud Mathenesse (Rotterdam): Leefbaarometer Ruim onvoldoende (3,75) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-08T19:54+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/d6ec4df3/hazesprong",
@@ -1301,7 +1540,8 @@
    "verdict_auto": true,
    "lbm": 3.95,
    "lbm_klasse": "Zwak",
-   "review": "Buurt Vreewijk (Rotterdam): Leefbaarometer Zwak (3,95) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Vreewijk (Rotterdam): Leefbaarometer Zwak (3,95) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-08T19:54+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/leiden-2321kv-457-omegaplantsoen-f11b778c86715b690c4f5f6fab12a6e9/",
@@ -9545,255 +9785,23 @@
    "lbm": 3.83,
    "lbm_klasse": "Zwak",
    "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/den-haag/05896d7e/waldorpstraat",
-   "titel": "Huis Waldorpstraat 461",
-   "sub": "2521 CJ Den Haag (Laakhaven-West)",
-   "huur": 843.0,
-   "m2": "24 m²",
-   "interieur": "",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-12T08:52+01:00",
-   "geo": {
-    "lat": 52.05976,
-    "lon": 4.31024,
-    "match": "Waldorpstraat 461, 2521CJ 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.1,
-    "km": 46.6,
-    "min": 40,
-    "min_spits": 53,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 843.0,
-    "service": null,
-    "borg": 843.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1686.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 1,
-    "m2": 24,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Laakhaven-West",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 3.83,
-    "klasse": 4,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.83,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/den-haag/bcfb813a/waldorpstraat",
-   "titel": "Huis Waldorpstraat 479",
-   "sub": "2521 CJ Den Haag (Laakhaven-West)",
-   "huur": 836.0,
-   "m2": "24 m²",
-   "interieur": "",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-23T08:56+01:00",
-   "geo": {
-    "lat": 52.05919,
-    "lon": 4.30981,
-    "match": "Waldorpstraat 479, 2521CJ 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.2,
-    "km": 46.7,
-    "min": 40,
-    "min_spits": 54,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 836.0,
-    "service": null,
-    "borg": 836.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1672.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 1,
-    "m2": 24,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Laakhaven-West",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 3.83,
-    "klasse": 4,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.83,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/den-haag/a13a5c24/waldorpstraat",
-   "titel": "Huis Waldorpstraat 1320",
-   "sub": "2521 CZ Den Haag (Laakhaven-West)",
-   "huur": 829.0,
-   "m2": "23 m²",
-   "interieur": "",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-12T08:52+01:00",
-   "geo": {
-    "lat": 52.05941,
-    "lon": 4.31068,
-    "match": "Waldorpstraat 1320, 2521CZ 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.1,
-    "km": 46.7,
-    "min": 39,
-    "min_spits": 53,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 829.0,
-    "service": null,
-    "borg": 829.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1658.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 1,
-    "m2": 23,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Laakhaven-West",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 3.83,
-    "klasse": 4,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.83,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/den-haag/09086ecc/waldorpstraat",
-   "titel": "Huis Waldorpstraat 1100",
-   "sub": "2521 CX Den Haag (Laakhaven-West)",
-   "huur": 843.0,
-   "m2": "23 m²",
-   "interieur": "",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-16T08:53+01:00",
-   "geo": {
-    "lat": 52.05938,
-    "lon": 4.31067,
-    "match": "Waldorpstraat 1100, 2521CX 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.1,
-    "km": 46.7,
-    "min": 40,
-    "min_spits": 53,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 843.0,
-    "service": null,
-    "borg": 843.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1686.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 1,
-    "m2": 23,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Laakhaven-West",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 3.83,
-    "klasse": 4,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.83,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-07T21:00+01:00",
-  "toegevoegd": 3,
+  "tijd": "2026-12-08T19:54+01:00",
+  "toegevoegd": 4,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
-   "Pararius voorburg: 0",
+   "Pararius voorburg: 27",
    "Pararius leidschendam: 0",
    "Pararius delft: 0",
    "Pararius schiedam: 0",
    "Pararius vlaardingen: 0",
    "Pararius zoetermeer: 0",
    "Pararius leiden: 0",
-   "Pararius dordrecht: 3",
+   "Pararius dordrecht: 0",
    "Pararius capelle-aan-den-ijssel: 0",
    "Pararius barendrecht: 0",
    "Pararius gouda: 0",
@@ -9808,10 +9816,10 @@
    "Pararius amsterdam: 0",
    "Pararius amstelveen: 0",
    "Pararius diemen: 0",
-   "Pararius duivendrecht: 25",
+   "Pararius duivendrecht: 0",
    "Pararius ouderkerk-aan-de-amstel: 0",
    "Pararius weesp: 0",
-   "Pararius hoofddorp: 23",
+   "Pararius hoofddorp: 0",
    "Pararius nieuw-vennep: 0",
    "Pararius badhoevedorp: 0",
    "Pararius haarlem: 0",
@@ -9827,8 +9835,8 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 26 in regio",
-   "verrijkt: 3 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 28 in regio",
+   "verrijkt: 4 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
