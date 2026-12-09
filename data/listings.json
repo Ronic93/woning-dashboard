@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T19:54+01:00",
+ "bijgewerkt": "2026-12-09T22:28+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,480 @@
  ],
  "nieuw": [
   {
+   "url": "https://www.pararius.nl/appartement-te-huur/delft/b74d9cbe/martinus-nijhofflaan",
+   "titel": "Appartement Martinus Nijhofflaan 2 D 10",
+   "sub": "2624 ES Delft (Poptahof-Zuid)",
+   "huur": 1051.0,
+   "m2": "42 m²",
+   "interieur": "Gestoffeerd",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 51.99736,
+    "lon": 4.35413,
+    "match": "Martinus Nijhofflaan 2D-10, 2624ES Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.7,
+    "km": 50.6,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1051.0,
+    "service": null,
+    "borg": 1051.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2102.0,
+    "eerste_betaling": 2102.0,
+    "eerste_betaling_max": 3153.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 42,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Poptahof-Zuid",
+    "gemeente": "Delft",
+    "lbm": 3.82,
+    "klasse": 3,
+    "onv": 3,
+    "soc": 3
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.82,
+   "lbm_klasse": "Onvoldoende",
+   "review": "Buurt Poptahof-Zuid (Delft): Leefbaarometer Onvoldoende (3,82) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/4cb52180/august-allebeplein",
+   "titel": "Appartement August Allebéplein 864",
+   "sub": "1062 AC Amsterdam (Overtoomse Veld)",
+   "huur": 933.0,
+   "m2": "28 m²",
+   "interieur": "Gestoffeerd",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 52.36353,
+    "lon": 4.84013,
+    "match": "August Allebéplein 864, 1062AC Amsterdam",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 9.1,
+    "km": 14.1,
+    "min": 16,
+    "min_spits": 22,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 933.0,
+    "service": null,
+    "borg": 933.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1866.0,
+    "eerste_betaling": 1866.0,
+    "eerste_betaling_max": 2799.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 28,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Overtoomse Veld-Zuid",
+    "gemeente": "Amsterdam",
+    "lbm": 4.03,
+    "klasse": 6,
+    "onv": 2,
+    "soc": 3
+   },
+   "verdict": "twijfel",
+   "verdict_auto": true,
+   "lbm": 4.03,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/5e76e6ed/eastonstraat",
+   "titel": "Appartement Eastonstraat",
+   "sub": "1068 JB Amsterdam (Osdorp-Oost)",
+   "huur": 1060.0,
+   "m2": "80 m²",
+   "interieur": "Gemeubileerd",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 52.35687,
+    "lon": 4.81571,
+    "match": "Eastonstraat, 1068JB Amsterdam",
+    "nauwkeurig": "postcode"
+   },
+   "rit": {
+    "hemelsbreed_km": 7.8,
+    "km": 11.6,
+    "min": 16,
+    "min_spits": 22,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1060.0,
+    "service": null,
+    "borg": 1060.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2120.0,
+    "eerste_betaling": 2120.0,
+    "eerste_betaling_max": 3180.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 80,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Osdorp-Zuidoost",
+    "gemeente": "Amsterdam",
+    "lbm": 4.01,
+    "klasse": 6,
+    "onv": 3,
+    "soc": 4
+   },
+   "verdict": "twijfel",
+   "verdict_auto": true,
+   "lbm": 4.01,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Osdorp-Zuidoost (Amsterdam): Leefbaarometer Ruim voldoende (4,01) – let op: veiligheid onder het gemiddelde, Nieuw-West (Slotermeer/Geuzenveld/Osdorp): wisselend, deels overlast. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/utrecht/5f94c1da/oudkerkhof",
+   "titel": "Appartement Oudkerkhof 46 A",
+   "sub": "3512 GL Utrecht (Domplein, Neude, Janskerkhof)",
+   "huur": 985.0,
+   "m2": "40 m²",
+   "interieur": "",
+   "plaats": "Utrecht",
+   "regio": "Utrecht",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 52.09204,
+    "lon": 5.12193,
+    "match": "Oudkerkhof 46A, 3512GL Utrecht",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 31.9,
+    "km": 46.3,
+    "min": 45,
+    "min_spits": 61,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 985.0,
+    "service": null,
+    "borg": 985.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1970.0,
+    "eerste_betaling": 1970.0,
+    "eerste_betaling_max": 2955.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 40,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Domplein, Neude, Janskerkhof",
+    "gemeente": "Utrecht",
+    "lbm": 4.35,
+    "klasse": 9,
+    "onv": 3,
+    "soc": 4
+   },
+   "verdict": "aanrader",
+   "verdict_auto": true,
+   "lbm": 4.35,
+   "lbm_klasse": "Uitstekend",
+   "review": "Buurt Domplein, Neude, Janskerkhof (Utrecht): Leefbaarometer Uitstekend (4,35) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/utrecht/2a941ef1/koekoekstraat",
+   "titel": "Appartement Koekoekstraat 31 J",
+   "sub": "3514 CS Utrecht (Vogelenbuurt)",
+   "huur": 892.0,
+   "m2": "20 m²",
+   "interieur": "Kaal",
+   "plaats": "Utrecht",
+   "regio": "Utrecht",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 52.09861,
+    "lon": 5.11983,
+    "match": "Koekoekstraat 31J, 3514CS Utrecht",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 31.3,
+    "km": 44.4,
+    "min": 41,
+    "min_spits": 55,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 892.0,
+    "service": null,
+    "borg": 892.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1784.0,
+    "eerste_betaling": 1784.0,
+    "eerste_betaling_max": 2676.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 20,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Vogelenbuurt",
+    "gemeente": "Utrecht",
+    "lbm": 4.27,
+    "klasse": 9,
+    "onv": 5,
+    "soc": 4
+   },
+   "verdict": "aanrader",
+   "verdict_auto": true,
+   "lbm": 4.27,
+   "lbm_klasse": "Uitstekend",
+   "review": "Buurt Vogelenbuurt (Utrecht): Leefbaarometer Uitstekend (4,27) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/amersfoort/b628bc2c/hogeweg",
+   "titel": "Appartement Hogeweg",
+   "sub": "3814 CC Amersfoort (Kruiskamp-Zuid)",
+   "huur": 1098.0,
+   "m2": "56 m²",
+   "interieur": "",
+   "plaats": "Amersfoort",
+   "regio": "Utrecht",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 52.15728,
+    "lon": 5.39876,
+    "match": "Hogeweg, 3814CC Amersfoort",
+    "nauwkeurig": "postcode"
+   },
+   "rit": {
+    "hemelsbreed_km": 44.4,
+    "km": 62.7,
+    "min": 51,
+    "min_spits": 69,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1098.0,
+    "service": null,
+    "borg": 1098.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2196.0,
+    "eerste_betaling": 2196.0,
+    "eerste_betaling_max": 3294.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 56,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Kruiskamp-Zuid",
+    "gemeente": "Amersfoort",
+    "lbm": 4.04,
+    "klasse": 6,
+    "onv": 3,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.04,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Kruiskamp-Zuid (Amersfoort): Leefbaarometer Ruim voldoende (4,04) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/amersfoort/346bae04/hogeweg",
+   "titel": "Appartement Hogeweg",
+   "sub": "3814 CC Amersfoort (Kruiskamp-Zuid)",
+   "huur": 1098.0,
+   "m2": "56 m²",
+   "interieur": "",
+   "plaats": "Amersfoort",
+   "regio": "Utrecht",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 52.15728,
+    "lon": 5.39876,
+    "match": "Hogeweg, 3814CC Amersfoort",
+    "nauwkeurig": "postcode"
+   },
+   "rit": {
+    "hemelsbreed_km": 44.4,
+    "km": 62.7,
+    "min": 51,
+    "min_spits": 69,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1098.0,
+    "service": null,
+    "borg": 1098.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2196.0,
+    "eerste_betaling": 2196.0,
+    "eerste_betaling_max": 3294.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 56,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Kruiskamp-Zuid",
+    "gemeente": "Amersfoort",
+    "lbm": 4.04,
+    "klasse": 6,
+    "onv": 3,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.04,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Kruiskamp-Zuid (Amersfoort): Leefbaarometer Ruim voldoende (4,04) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/amersfoort/35c00978/hogeweg",
+   "titel": "Appartement Hogeweg",
+   "sub": "3814 CC Amersfoort (Kruiskamp-Zuid)",
+   "huur": 1016.0,
+   "m2": "42 m²",
+   "interieur": "",
+   "plaats": "Amersfoort",
+   "regio": "Utrecht",
+   "bron": "Pararius",
+   "gevonden": "2026-12-09T22:28+01:00",
+   "geo": {
+    "lat": 52.15728,
+    "lon": 5.39876,
+    "match": "Hogeweg, 3814CC Amersfoort",
+    "nauwkeurig": "postcode"
+   },
+   "rit": {
+    "hemelsbreed_km": 44.4,
+    "km": 62.7,
+    "min": 51,
+    "min_spits": 69,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1016.0,
+    "service": null,
+    "borg": 1016.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2032.0,
+    "eerste_betaling": 2032.0,
+    "eerste_betaling_max": 3048.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 42,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Kruiskamp-Zuid",
+    "gemeente": "Amersfoort",
+    "lbm": 4.04,
+    "klasse": 6,
+    "onv": 3,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.04,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Kruiskamp-Zuid (Amersfoort): Leefbaarometer Ruim voldoende (4,04) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/9e60e877/valkenboslaan",
    "titel": "Appartement Valkenboslaan 102 C",
    "sub": "2563 CN Den Haag (Valkenboskwartier)",
@@ -1304,7 +1778,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Hollandiabuurt (Schiedam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-08T19:54+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/den-haag-2512bl-1-d-1-paviljoensgracht-3469a44ad64341c31c274cc5e65d41c0/",
@@ -2360,7 +2834,7 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-07T21:00+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f158ccd1/august-allebeplein",
@@ -2420,7 +2894,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-07T21:00+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f53e6727/august-allebeplein",
@@ -2480,7 +2954,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-07T21:00+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/2bf20ef5/august-allebeplein",
@@ -2538,7 +3012,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-07T21:00+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/3b04a939/august-allebeplein",
@@ -2598,7 +3072,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-07T21:00+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/76493911/elizabeth-cady-stantonplein",
@@ -2718,7 +3192,7 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-07T21:00+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/utrecht-3534bm-34-tussenbusstraat-29eefaacb86855772b921890f67b1841/",
@@ -3424,7 +3898,7 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-07T21:00+01:00"
+   "gezien": "2026-12-09T22:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/7da5c16e/heemskerckstraat",
@@ -3556,7 +4030,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-28T16:44+01:00",
-   "gezien": "2026-12-02T04:14+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
    "geo": {
     "lat": 52.3688,
     "lon": 4.94648,
@@ -4446,7 +4920,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-26T18:10+01:00",
-   "gezien": "2026-12-07T21:00+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
    "geo": {
     "lat": 52.43536,
     "lon": 4.82003,
@@ -4978,7 +5452,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-24T19:02+01:00",
-   "gezien": "2026-12-07T21:00+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
    "geo": {
     "lat": 52.31582,
     "lon": 4.95259,
@@ -5624,7 +6098,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-20T08:50+01:00",
-   "gezien": "2026-12-07T21:00+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
    "geo": {
     "lat": 52.44657,
     "lon": 4.84374,
@@ -6336,7 +6810,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-18T16:53+01:00",
-   "gezien": "2026-12-07T21:00+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
    "geo": {
     "lat": 52.3158,
     "lon": 4.95249,
@@ -7045,7 +7519,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-12-07T21:00+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
    "geo": {
     "lat": 52.22507,
     "lon": 5.16772,
@@ -7105,7 +7579,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-12-07T21:00+01:00",
+   "gezien": "2026-12-09T22:28+01:00",
    "geo": {
     "lat": 52.31572,
     "lon": 4.95236,
@@ -9317,486 +9791,18 @@
    "lbm": 4.18,
    "lbm_klasse": "Goed",
    "review": "Buurt Nieuwe Park Oost (Gouda): Leefbaarometer Goed (4,18) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/68595969/elizabeth-cady-stantonplein",
-   "titel": "Appartement Elizabeth Cady Stantonplein 625",
-   "sub": "1102 BL Amsterdam (Amsterdamse Poort e.o.)",
-   "huur": 799.0,
-   "m2": "27 m²",
-   "interieur": "Gestoffeerd",
-   "plaats": "Amsterdam",
-   "regio": "Amsterdam e.o.",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T15:37+01:00",
-   "gezien": "2026-12-07T21:00+01:00",
-   "geo": {
-    "lat": 52.31573,
-    "lon": 4.95238,
-    "match": "Elizabeth Cady Stantonplein 625, 1102BL Amsterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 11.9,
-    "km": 15.8,
-    "min": 17,
-    "min_spits": 23,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 784.0,
-    "service": null,
-    "borg": 784.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 1568.0,
-    "eerste_betaling": 1568.0,
-    "eerste_betaling_max": 2352.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 27,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "F-buurt",
-    "gemeente": "Amsterdam",
-    "lbm": 3.84,
-    "klasse": 4,
-    "onv": 2,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.84,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/haarlem/ee94c21e/berckheydestraat",
-   "titel": "Appartement Berckheydestraat",
-   "sub": "2021 ET Haarlem (Frans Halsbuurt)",
-   "huur": 980.0,
-   "m2": "21 m²",
-   "interieur": "",
-   "plaats": "Haarlem",
-   "regio": "Amsterdam e.o.",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T15:37+01:00",
-   "gezien": "2026-11-24T09:02+01:00",
-   "geo": {
-    "lat": 52.39133,
-    "lon": 4.63718,
-    "match": "Berckheydestraat, 2021ET Haarlem",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 15.0,
-    "km": 21.4,
-    "min": 22,
-    "min_spits": 29,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 980.0,
-    "service": 125.0,
-    "borg": 1959.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 3064.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": 21,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Frans Halsbuurt",
-    "gemeente": "Haarlem",
-    "lbm": 4.18,
-    "klasse": 7,
-    "onv": 4,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.18,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Frans Halsbuurt (Haarlem): Leefbaarometer Goed (4,18) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/3584ae2f/august-allebeplein",
-   "titel": "Appartement August Allebéplein 198",
-   "sub": "1062 AC Amsterdam (Overtoomse Veld)",
-   "huur": 933.0,
-   "m2": "28 m²",
-   "interieur": "Gestoffeerd",
-   "plaats": "Amsterdam",
-   "regio": "Amsterdam e.o.",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T15:37+01:00",
-   "gezien": "2026-11-23T08:56+01:00",
-   "geo": {
-    "lat": 52.36352,
-    "lon": 4.8397,
-    "match": "August Allebéplein 198, 1062AC Amsterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 9.1,
-    "km": 14.1,
-    "min": 16,
-    "min_spits": 22,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 933.0,
-    "service": 115.0,
-    "borg": 933.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1981.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 28,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Overtoomse Veld-Zuid",
-    "gemeente": "Amsterdam",
-    "lbm": 4.03,
-    "klasse": 6,
-    "onv": 2,
-    "soc": 3
-   },
-   "verdict": "twijfel",
-   "verdict_auto": true,
-   "lbm": 4.03,
-   "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/amsterdam-1093kl-1-99-polderweg-d82c62c7f0e0a2d3c2d601d16dc34fd7/",
-   "titel": "Appartement Polderweg 1 99",
-   "sub": "1093KL Amsterdam",
-   "huur": 1037.0,
-   "m2": "47 m²",
-   "interieur": "",
-   "plaats": "Amsterdam",
-   "regio": "Amsterdam e.o.",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-11T15:37+01:00",
-   "geo": {
-    "lat": 52.35761,
-    "lon": 4.92815,
-    "match": "Polderweg 1-99, 1093KL Amsterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 12.4,
-    "km": 21.5,
-    "min": 22,
-    "min_spits": 30,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1037.0,
-    "service": 100.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1137.0
-   },
-   "ruimte": {
-    "kamers": 2,
-    "slaapkamers": 1,
-    "m2": 47,
-    "kamers_geschat": true
-   },
-   "buurt": {
-    "naam": "Oostpoort",
-    "gemeente": "Amsterdam",
-    "lbm": 4.2,
-    "klasse": 8,
-    "onv": 2,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.2,
-   "lbm_klasse": "Zeer goed",
-   "review": "Buurt Oostpoort (Amsterdam): Leefbaarometer Zeer goed (4,2) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-16T08:53+01:00"
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/289bbfec/heymansstraat",
-   "titel": "Appartement Heymansstraat 89",
-   "sub": "3076 CE Rotterdam (Lombardijen)",
-   "huur": 741.0,
-   "m2": "70 m²",
-   "interieur": "Kaal",
-   "plaats": "Rotterdam",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-20T08:50+01:00",
-   "geo": {
-    "lat": 51.87808,
-    "lon": 4.51989,
-    "match": "Heymansstraat 89, 3076CE Rotterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 49.2,
-    "km": 74.8,
-    "min": 59,
-    "min_spits": 80,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 741.0,
-    "service": 101.11,
-    "borg": 741.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 1482.0,
-    "eerste_betaling": 1583.11,
-    "eerste_betaling_max": 2324.11
-   },
-   "ruimte": {
-    "kamers": 3,
-    "slaapkamers": 2,
-    "m2": 70,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Lombardijen",
-    "gemeente": "Rotterdam",
-    "lbm": 3.88,
-    "klasse": 4,
-    "onv": 2,
-    "soc": 4
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.88,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Lombardijen (Rotterdam): Leefbaarometer Zwak (3,88) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/den-haag/e16f002a/waldorpstraat",
-   "titel": "Huis Waldorpstraat 475 A",
-   "sub": "2521 CJ Den Haag (Laakhaven-West)",
-   "huur": 850.0,
-   "m2": "24 m²",
-   "interieur": "",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-11T08:56+01:00",
-   "geo": {
-    "lat": 52.0593,
-    "lon": 4.30985,
-    "match": "Waldorpstraat 475A, 2521CJ 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.2,
-    "km": 46.7,
-    "min": 40,
-    "min_spits": 54,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 850.0,
-    "service": null,
-    "borg": 850.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1700.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 1,
-    "m2": 24,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Laakhaven-West",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 3.83,
-    "klasse": 4,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.83,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/den-haag/e09d698e/waldorpstraat",
-   "titel": "Huis Waldorpstraat 1212",
-   "sub": "2521 CZ Den Haag (Laakhaven-West)",
-   "huur": 884.0,
-   "m2": "32 m²",
-   "interieur": "",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-11T08:56+01:00",
-   "geo": {
-    "lat": 52.05935,
-    "lon": 4.31093,
-    "match": "Waldorpstraat 1212, 2521CZ 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.1,
-    "km": 46.7,
-    "min": 40,
-    "min_spits": 53,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 884.0,
-    "service": null,
-    "borg": 884.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1768.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 1,
-    "m2": 32,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Laakhaven-West",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 3.83,
-    "klasse": 4,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.83,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/den-haag/65e0150e/waldorpstraat",
-   "titel": "Huis Waldorpstraat 824",
-   "sub": "2521 CW Den Haag (Laakhaven-West)",
-   "huur": 802.0,
-   "m2": "25 m²",
-   "interieur": "",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-11T08:56+01:00",
-   "gezien": "2026-11-16T08:53+01:00",
-   "geo": {
-    "lat": 52.05968,
-    "lon": 4.31076,
-    "match": "Waldorpstraat 824, 2521CW 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.1,
-    "km": 46.6,
-    "min": 39,
-    "min_spits": 53,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 802.0,
-    "service": null,
-    "borg": 802.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1604.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 1,
-    "m2": 25,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Laakhaven-West",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 3.83,
-    "klasse": 4,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.83,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Laakhaven-West ('s-Gravenhage): Leefbaarometer Zwak (3,83) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-08T19:54+01:00",
-  "toegevoegd": 4,
+  "tijd": "2026-12-09T22:28+01:00",
+  "toegevoegd": 8,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
-   "Pararius voorburg: 27",
+   "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
-   "Pararius delft: 0",
+   "Pararius delft: 2",
    "Pararius schiedam: 0",
    "Pararius vlaardingen: 0",
    "Pararius zoetermeer: 0",
@@ -9816,7 +9822,7 @@
    "Pararius amsterdam: 0",
    "Pararius amstelveen: 0",
    "Pararius diemen: 0",
-   "Pararius duivendrecht: 0",
+   "Pararius duivendrecht: 25",
    "Pararius ouderkerk-aan-de-amstel: 0",
    "Pararius weesp: 0",
    "Pararius hoofddorp: 0",
@@ -9834,9 +9840,9 @@
    "Pararius muiden: 0",
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
-   "Pararius naarden: 0",
-   "ikwilhuren: 28 in regio",
-   "verrijkt: 4 (bestemming Fokkerweg 300, Oude Meer)"
+   "Pararius naarden: 25",
+   "ikwilhuren: 25 in regio",
+   "verrijkt: 8 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
