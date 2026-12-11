@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11T00:16+01:00",
+ "bijgewerkt": "2026-12-12T00:48+01:00",
  "listings": [
   {
    "id": "1",
@@ -953,6 +953,63 @@
   }
  ],
  "nieuw": [
+  {
+   "url": "https://ikwilhuren.nu/object/amsterdam-1033sc-36-l2-tt-vasumweg-b8eba731b5268c53807d8c1e2300e17a/",
+   "titel": "Appartement Tt. Vasumweg 36 L2",
+   "sub": "1033SC Amsterdam",
+   "huur": 943.0,
+   "m2": "48 m²",
+   "interieur": "",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-12T00:48+01:00",
+   "geo": {
+    "lat": 52.40405,
+    "lon": 4.89429,
+    "match": "tt. Vasumweg 36L-2, 1033SC Amsterdam",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 14.8,
+    "km": 24.5,
+    "min": 25,
+    "min_spits": 34,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 943.0,
+    "service": 55.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 998.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 48,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "NDSM terrein",
+    "gemeente": "Amsterdam",
+    "lbm": 3.89,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.89,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt NDSM terrein (Amsterdam): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/6fddaf60/dordtselaan",
    "titel": "Appartement Dordtselaan",
@@ -9746,75 +9803,17 @@
    "lbm_klasse": "Zwak",
    "review": "Buurt Taag- en Rubicondreef en omgeving (Utrecht): Leefbaarometer Zwak (3,92) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
    "gezien": "2026-11-16T08:53+01:00"
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/5a26e01c/dickensstraat",
-   "titel": "Appartement Dickensstraat",
-   "sub": "3076 SC Rotterdam (Lombardijen)",
-   "huur": 1082.0,
-   "m2": "69 m²",
-   "interieur": "Gestoffeerd",
-   "plaats": "Rotterdam",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-12T08:52+01:00",
-   "gezien": "2026-12-03T08:58+01:00",
-   "geo": {
-    "lat": 51.87372,
-    "lon": 4.51617,
-    "match": "Dickensstraat, 3076SC Rotterdam",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 49.7,
-    "km": 74.9,
-    "min": 60,
-    "min_spits": 81,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1082.0,
-    "service": 54.0,
-    "borg": 2055.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 3191.0
-   },
-   "ruimte": {
-    "kamers": 3,
-    "slaapkamers": 2,
-    "m2": 69,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Lombardijen",
-    "gemeente": "Rotterdam",
-    "lbm": 3.88,
-    "klasse": 4,
-    "onv": 2,
-    "soc": 4
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.88,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Lombardijen (Rotterdam): Leefbaarometer Zwak (3,88) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-11T00:16+01:00",
-  "toegevoegd": 6,
+  "tijd": "2026-12-12T00:48+01:00",
+  "toegevoegd": 1,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
-   "Pararius rijswijk: 2",
+   "Pararius rijswijk: 0",
    "Pararius voorburg: 0",
-   "Pararius leidschendam: 28",
+   "Pararius leidschendam: 0",
    "Pararius delft: 0",
    "Pararius schiedam: 0",
    "Pararius vlaardingen: 0",
@@ -9824,10 +9823,10 @@
    "Pararius capelle-aan-den-ijssel: 0",
    "Pararius barendrecht: 0",
    "Pararius gouda: 0",
-   "Pararius alphen-aan-den-rijn: 2",
+   "Pararius alphen-aan-den-rijn: 0",
    "Pararius utrecht: 0",
    "Pararius nieuwegein: 0",
-   "Pararius houten: 23",
+   "Pararius houten: 0",
    "Pararius zeist: 0",
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
@@ -9839,10 +9838,10 @@
    "Pararius ouderkerk-aan-de-amstel: 0",
    "Pararius weesp: 0",
    "Pararius hoofddorp: 0",
-   "Pararius nieuw-vennep: 23",
+   "Pararius nieuw-vennep: 0",
    "Pararius badhoevedorp: 0",
    "Pararius haarlem: 0",
-   "Pararius heemstede: 22",
+   "Pararius heemstede: 0",
    "Pararius zaandam: 0",
    "Pararius koog-aan-de-zaan: 0",
    "Pararius purmerend: 0",
@@ -9854,8 +9853,8 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 26 in regio",
-   "verrijkt: 6 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 31 in regio",
+   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
