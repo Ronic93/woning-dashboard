@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12T00:48+01:00",
+ "bijgewerkt": "2026-12-12T23:33+01:00",
  "listings": [
   {
    "id": "1",
@@ -1008,7 +1008,8 @@
    "verdict_auto": true,
    "lbm": 3.89,
    "lbm_klasse": "Zwak",
-   "review": "Buurt NDSM terrein (Amsterdam): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt NDSM terrein (Amsterdam): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/6fddaf60/dordtselaan",
@@ -1314,7 +1315,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-12-11T00:16+01:00",
-   "gezien": "2026-12-11T00:16+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.31573,
     "lon": 4.95238,
@@ -1433,7 +1434,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-12-09T22:28+01:00",
-   "gezien": "2026-12-11T00:16+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.36353,
     "lon": 4.84013,
@@ -1493,7 +1494,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-12-09T22:28+01:00",
-   "gezien": "2026-12-11T00:16+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.35687,
     "lon": 4.81571,
@@ -3253,7 +3254,7 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-11T00:16+01:00"
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f158ccd1/august-allebeplein",
@@ -3313,7 +3314,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-11T00:16+01:00"
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f53e6727/august-allebeplein",
@@ -3373,7 +3374,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-11T00:16+01:00"
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/2bf20ef5/august-allebeplein",
@@ -3431,7 +3432,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-11T00:16+01:00"
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/3b04a939/august-allebeplein",
@@ -3491,7 +3492,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-11T00:16+01:00"
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/76493911/elizabeth-cady-stantonplein",
@@ -3611,7 +3612,7 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-11T00:16+01:00"
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/utrecht-3534bm-34-tussenbusstraat-29eefaacb86855772b921890f67b1841/",
@@ -4318,7 +4319,7 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-11T00:16+01:00"
+   "gezien": "2026-12-12T23:33+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/7da5c16e/heemskerckstraat",
@@ -5340,7 +5341,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-26T18:10+01:00",
-   "gezien": "2026-12-09T22:28+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.43536,
     "lon": 4.82003,
@@ -5872,7 +5873,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-24T19:02+01:00",
-   "gezien": "2026-12-11T00:16+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.31582,
     "lon": 4.95259,
@@ -6518,7 +6519,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-20T08:50+01:00",
-   "gezien": "2026-12-09T22:28+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.44657,
     "lon": 4.84374,
@@ -7230,7 +7231,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-18T16:53+01:00",
-   "gezien": "2026-12-11T00:16+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.3158,
     "lon": 4.95249,
@@ -7999,7 +8000,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-12-11T00:16+01:00",
+   "gezien": "2026-12-12T23:33+01:00",
    "geo": {
     "lat": 52.31572,
     "lon": 4.95236,
@@ -9806,8 +9807,8 @@
   }
  ],
  "refresh": {
-  "tijd": "2026-12-12T00:48+01:00",
-  "toegevoegd": 1,
+  "tijd": "2026-12-12T23:33+01:00",
+  "toegevoegd": 0,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
@@ -9844,7 +9845,7 @@
    "Pararius heemstede: 0",
    "Pararius zaandam: 0",
    "Pararius koog-aan-de-zaan: 0",
-   "Pararius purmerend: 0",
+   "Pararius purmerend: 21",
    "Pararius landsmeer: 0",
    "Pararius uithoorn: 0",
    "Pararius aalsmeer: 0",
@@ -9854,7 +9855,7 @@
    "Pararius bussum: 0",
    "Pararius naarden: 0",
    "ikwilhuren: 31 in regio",
-   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
+   "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
