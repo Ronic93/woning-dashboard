@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12T23:33+01:00",
+ "bijgewerkt": "2026-12-13T23:01+01:00",
  "listings": [
   {
    "id": "1",
@@ -1009,7 +1009,7 @@
    "lbm": 3.89,
    "lbm_klasse": "Zwak",
    "review": "Buurt NDSM terrein (Amsterdam): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-12T23:33+01:00"
+   "gezien": "2026-12-13T23:01+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/6fddaf60/dordtselaan",
@@ -9807,7 +9807,7 @@
   }
  ],
  "refresh": {
-  "tijd": "2026-12-12T23:33+01:00",
+  "tijd": "2026-12-13T23:01+01:00",
   "toegevoegd": 0,
   "log": [
    "Pararius rotterdam: 0",
@@ -9845,7 +9845,7 @@
    "Pararius heemstede: 0",
    "Pararius zaandam: 0",
    "Pararius koog-aan-de-zaan: 0",
-   "Pararius purmerend: 21",
+   "Pararius purmerend: 0",
    "Pararius landsmeer: 0",
    "Pararius uithoorn: 0",
    "Pararius aalsmeer: 0",
