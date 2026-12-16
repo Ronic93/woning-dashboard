@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T03:31+01:00",
+ "bijgewerkt": "2026-12-16T18:28+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,297 @@
  ],
  "nieuw": [
   {
+   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/1a55409b/grotekerkplein",
+   "titel": "Appartement Grotekerkplein",
+   "sub": "3011 GD Rotterdam (Stadsdriehoek)",
+   "huur": 1090.0,
+   "m2": "33 m²",
+   "interieur": "Gemeubileerd",
+   "plaats": "Rotterdam",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-16T18:28+01:00",
+   "geo": {
+    "lat": 51.92114,
+    "lon": 4.48601,
+    "match": "Grotekerkplein, 3011GD Rotterdam",
+    "nauwkeurig": "postcode"
+   },
+   "rit": {
+    "hemelsbreed_km": 45.7,
+    "km": 61.7,
+    "min": 53,
+    "min_spits": 72,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1090.0,
+    "service": null,
+    "borg": 1090.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2180.0,
+    "eerste_betaling": 2180.0,
+    "eerste_betaling_max": 3270.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 33,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Stadsdriehoek",
+    "gemeente": "Rotterdam",
+    "lbm": 4.21,
+    "klasse": 8,
+    "onv": 3,
+    "soc": 3
+   },
+   "verdict": "aanrader",
+   "verdict_auto": true,
+   "lbm": 4.21,
+   "lbm_klasse": "Zeer goed",
+   "review": "Buurt Stadsdriehoek (Rotterdam): Leefbaarometer Zeer goed (4,21) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/9112e8d4/franselaan",
+   "titel": "Appartement Franselaan",
+   "sub": "3028 AB Rotterdam (Oud Mathenesse)",
+   "huur": 920.0,
+   "m2": "51 m²",
+   "interieur": "Gestoffeerd",
+   "plaats": "Rotterdam",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-16T18:28+01:00",
+   "geo": {
+    "lat": 51.91724,
+    "lon": 4.42342,
+    "match": "Franselaan, 3028AB Rotterdam",
+    "nauwkeurig": "postcode"
+   },
+   "rit": {
+    "hemelsbreed_km": 48.1,
+    "km": 59.9,
+    "min": 49,
+    "min_spits": 66,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 920.0,
+    "service": null,
+    "borg": 920.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 1840.0,
+    "eerste_betaling": 1840.0,
+    "eerste_betaling_max": 2760.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 51,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Oud Mathenesse",
+    "gemeente": "Rotterdam",
+    "lbm": 3.75,
+    "klasse": 2,
+    "onv": 2,
+    "soc": 3
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.75,
+   "lbm_klasse": "Ruim onvoldoende",
+   "review": "Buurt Oud Mathenesse (Rotterdam): Leefbaarometer Ruim onvoldoende (3,75) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-86-delflandplein-c657a8277f29348f395f9a7a33df9c3d/",
+   "titel": "Appartement Delflandplein 86",
+   "sub": "2624GD Delft",
+   "huur": 1002.0,
+   "m2": "42 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-16T18:28+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 86, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1002.0,
+    "service": 70.0,
+    "borg": 1002.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2004.0,
+    "eerste_betaling": 2074.0,
+    "eerste_betaling_max": 3076.0
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 42,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/hilversum-1216sb-127-franciscusweg-c4ffc2e4b4414dea152ce228e2dad0ff/",
+   "titel": "Eengezinswoning Franciscusweg 127",
+   "sub": "1216SB Hilversum",
+   "huur": 850.0,
+   "m2": " m²",
+   "interieur": "",
+   "plaats": "Hilversum",
+   "regio": "Amsterdam e.o.",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-16T18:28+01:00",
+   "geo": {
+    "lat": 52.21562,
+    "lon": 5.14519,
+    "match": "Franciscusweg 127, 1216SB Hilversum",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 26.0,
+    "km": 34.4,
+    "min": 32,
+    "min_spits": 43,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 850.0,
+    "service": 192.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1042.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": null,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Kerkelanden",
+    "gemeente": "Hilversum",
+    "lbm": 4.08,
+    "klasse": 6,
+    "onv": 5,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.08,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Kerkelanden (Hilversum): Leefbaarometer Ruim voldoende (4,08) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/hilversum-1216rz-85-franciscusweg-8f59af9a4fb2c9f4fd54f810b3bbe4df/",
+   "titel": "Eengezinswoning Franciscusweg 85",
+   "sub": "1216RZ Hilversum",
+   "huur": 850.0,
+   "m2": " m²",
+   "interieur": "",
+   "plaats": "Hilversum",
+   "regio": "Amsterdam e.o.",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-16T18:28+01:00",
+   "geo": {
+    "lat": 52.21538,
+    "lon": 5.14513,
+    "match": "Franciscusweg 85, 1216RZ Hilversum",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 26.0,
+    "km": 34.2,
+    "min": 32,
+    "min_spits": 43,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 850.0,
+    "service": 192.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1042.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": null,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Kerkelanden",
+    "gemeente": "Hilversum",
+    "lbm": 4.08,
+    "klasse": 6,
+    "onv": 5,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.08,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Kerkelanden (Hilversum): Leefbaarometer Ruim voldoende (4,08) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/703d9208/slotstraat",
    "titel": "Appartement Slotstraat",
    "sub": "3062 PP Rotterdam (Kralingen Oost)",
@@ -1010,7 +1301,8 @@
    "verdict_auto": true,
    "lbm": 4.31,
    "lbm_klasse": "Uitstekend",
-   "review": "Buurt Kralingen Oost (Rotterdam): Leefbaarometer Uitstekend (4,31) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Kralingen Oost (Rotterdam): Leefbaarometer Uitstekend (4,31) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-16T18:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/vlaardingen/e591b2b3/jan-thijssenstraat",
@@ -1186,7 +1478,8 @@
    "verdict_auto": true,
    "lbm": 3.93,
    "lbm_klasse": "Zwak",
-   "review": "Buurt Loenermark (Amsterdam): Leefbaarometer Zwak (3,93) – let op: veiligheid onder het gemiddelde, Noord (Banne/Vogelbuurt/Waterlandplein): wisselend, deels overlast. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Loenermark (Amsterdam): Leefbaarometer Zwak (3,93) – let op: veiligheid onder het gemiddelde, Noord (Banne/Vogelbuurt/Waterlandplein): wisselend, deels overlast. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-16T18:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/514ebc21/marktweg",
@@ -1319,7 +1612,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-15T03:22+01:00",
-   "gezien": "2026-12-16T03:31+01:00",
+   "gezien": "2026-12-16T18:28+01:00",
    "geo": {
     "lat": 51.91546,
     "lon": 4.46368,
@@ -1439,7 +1732,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-15T03:22+01:00",
-   "gezien": "2026-12-16T03:31+01:00",
+   "gezien": "2026-12-16T18:28+01:00",
    "geo": {
     "lat": 51.89842,
     "lon": 4.51093,
@@ -2020,7 +2313,7 @@
    "lbm": 3.89,
    "lbm_klasse": "Zwak",
    "review": "Buurt Bloemhof (Rotterdam): Leefbaarometer Zwak (3,89) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-16T03:31+01:00"
+   "gezien": "2026-12-16T18:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/7abeb76a/sternstraat",
@@ -2080,7 +2373,7 @@
    "lbm": 3.75,
    "lbm_klasse": "Onvoldoende",
    "review": "Buurt Carnisse (Rotterdam): Leefbaarometer Onvoldoende (3,75) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-16T03:31+01:00"
+   "gezien": "2026-12-16T18:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/cc2889fa/spinozaweg",
@@ -3329,7 +3622,7 @@
    "lbm": 3.75,
    "lbm_klasse": "Ruim onvoldoende",
    "review": "Buurt Oud Mathenesse (Rotterdam): Leefbaarometer Ruim onvoldoende (3,75) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-08T19:54+01:00"
+   "gezien": "2026-12-16T18:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/d6ec4df3/hazesprong",
@@ -3389,7 +3682,7 @@
    "lbm": 3.95,
    "lbm_klasse": "Zwak",
    "review": "Buurt Vreewijk (Rotterdam): Leefbaarometer Zwak (3,95) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-08T19:54+01:00"
+   "gezien": "2026-12-16T18:28+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/leiden-2321kv-457-omegaplantsoen-f11b778c86715b690c4f5f6fab12a6e9/",
@@ -5643,7 +5936,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-11-27T17:53+01:00",
-   "gezien": "2026-12-06T16:51+01:00",
+   "gezien": "2026-12-16T18:28+01:00",
    "geo": {
     "lat": 51.92722,
     "lon": 4.50168,
@@ -5984,7 +6277,7 @@
    "lbm": 4.21,
    "lbm_klasse": "Zeer goed",
    "review": "Buurt Stadsdriehoek (Rotterdam): Leefbaarometer Zeer goed (4,21) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-06T16:51+01:00"
+   "gezien": "2026-12-16T18:28+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/den-haag/05f07f91/paul-krugerlaan",
@@ -9530,323 +9823,33 @@
    "lbm_klasse": "Uitstekend",
    "review": "Buurt Vogelenbuurt (Utrecht): Leefbaarometer Uitstekend (4,27) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
    "gezien": "2026-12-03T08:58+01:00"
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/delft-2624gd-48-delflandplein-e2e914ae4c1ca3a975a629208d603347/",
-   "titel": "Appartement Delflandplein 48",
-   "sub": "2624GD Delft",
-   "huur": 1002.0,
-   "m2": "42 m²",
-   "interieur": "",
-   "plaats": "Delft",
-   "regio": "Zuid-Holland",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-16T17:12+01:00",
-   "geo": {
-    "lat": 51.99663,
-    "lon": 4.35381,
-    "match": "Delflandplein 48, 2624GD Delft",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 43.8,
-    "km": 50.3,
-    "min": 43,
-    "min_spits": 58,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1002.0,
-    "service": 103.88,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1105.88
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 0,
-    "m2": 42,
-    "kamers_geschat": true
-   },
-   "buurt": {
-    "naam": "Roland Holstbuurt",
-    "gemeente": "Delft",
-    "lbm": 3.91,
-    "klasse": 4,
-    "onv": 4,
-    "soc": 4
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.91,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-17T08:57+01:00"
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/leiden-2321kv-493-omegaplantsoen-2068379ab8ad375bd19fe1e113601b86/",
-   "titel": "Appartement Omegaplantsoen 493",
-   "sub": "2321KV Leiden",
-   "huur": 1050.0,
-   "m2": "48 m²",
-   "interieur": "",
-   "plaats": "Leiden",
-   "regio": "Zuid-Holland",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-16T17:12+01:00",
-   "geo": {
-    "lat": 52.14454,
-    "lon": 4.49202,
-    "match": "Omegaplantsoen 493, 2321KV Leiden",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 25.6,
-    "km": 31.9,
-    "min": 27,
-    "min_spits": 37,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1050.0,
-    "service": 48.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1098.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": 0,
-    "m2": 48,
-    "kamers_geschat": true
-   },
-   "buurt": {
-    "naam": "Cronestein",
-    "gemeente": "Leiden",
-    "lbm": 3.89,
-    "klasse": 4,
-    "onv": 4,
-    "soc": 4
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.89,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Cronestein (Leiden): Leefbaarometer Zwak (3,89) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-17T08:57+01:00"
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/utrecht-3534bm-416-tussenbusstraat-272b3bb8b8c2898ce8a7060b4268260f/",
-   "titel": "Appartement Tussenbusstraat 416",
-   "sub": "3534BM Utrecht",
-   "huur": 944.0,
-   "m2": "51 m²",
-   "interieur": "",
-   "plaats": "Utrecht",
-   "regio": "Utrecht",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-16T17:12+01:00",
-   "geo": {
-    "lat": 52.10107,
-    "lon": 5.09109,
-    "match": "Tussenbusstraat 416, 3534BM Utrecht",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 29.7,
-    "km": 41.3,
-    "min": 38,
-    "min_spits": 51,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 944.0,
-    "service": 60.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1004.0
-   },
-   "ruimte": {
-    "kamers": 2,
-    "slaapkamers": 1,
-    "m2": 51,
-    "kamers_geschat": true
-   },
-   "buurt": {
-    "naam": "Schepenbuurt, Cartesiusweg e.o.",
-    "gemeente": "Utrecht",
-    "lbm": 4.13,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 5
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.13,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-17T08:57+01:00"
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/8f2894fb/2e-middellandstraat",
-   "titel": "Appartement 2e Middellandstraat 12 1",
-   "sub": "3021 BN Rotterdam (Middelland)",
-   "huur": 843.0,
-   "m2": "51 m²",
-   "interieur": "",
-   "plaats": "Rotterdam",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-15T08:52+01:00",
-   "gezien": "2026-12-03T08:58+01:00",
-   "geo": {
-    "lat": 51.9176,
-    "lon": 4.45717,
-    "match": "2e Middellandstraat 12A-01, 3021BN Rotterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 47.0,
-    "km": 60.4,
-    "min": 50,
-    "min_spits": 68,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 843.0,
-    "service": 30.0,
-    "borg": 843.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1716.0
-   },
-   "ruimte": {
-    "kamers": 2,
-    "slaapkamers": 1,
-    "m2": 51,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Middelland",
-    "gemeente": "Rotterdam",
-    "lbm": 4.13,
-    "klasse": 7,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "twijfel",
-   "verdict_auto": true,
-   "lbm": 4.13,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Middelland (Rotterdam): Leefbaarometer Goed (4,13) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f4464755/elizabeth-cady-stantonplein",
-   "titel": "Appartement Elizabeth Cady Stantonplein 353",
-   "sub": "1102 BL Amsterdam (Amsterdamse Poort e.o.)",
-   "huur": 814.0,
-   "m2": "34 m²",
-   "interieur": "Gestoffeerd",
-   "plaats": "Amsterdam",
-   "regio": "Amsterdam e.o.",
-   "bron": "Pararius",
-   "gevonden": "2026-11-15T08:52+01:00",
-   "gezien": "2026-11-19T08:53+01:00",
-   "geo": {
-    "lat": 52.31596,
-    "lon": 4.95237,
-    "match": "Elizabeth Cady Stantonplein 353, 1102BL Amsterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 11.9,
-    "km": 15.8,
-    "min": 17,
-    "min_spits": 23,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 798.0,
-    "service": 135.0,
-    "borg": 798.0,
-    "borg_bron": "advertentie",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 1731.0
-   },
-   "ruimte": {
-    "kamers": 1,
-    "slaapkamers": null,
-    "m2": 34,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "F-buurt",
-    "gemeente": "Amsterdam",
-    "lbm": 3.84,
-    "klasse": 4,
-    "onv": 2,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.84,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-16T03:31+01:00",
-  "toegevoegd": 4,
+  "tijd": "2026-12-16T18:28+01:00",
+  "toegevoegd": 5,
   "log": [
-   "Pararius rotterdam: 0",
+   "Pararius rotterdam: 30",
    "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
    "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
-   "Pararius delft: 27",
+   "Pararius delft: 0",
    "Pararius schiedam: 0",
-   "Pararius vlaardingen: 1",
+   "Pararius vlaardingen: 0",
    "Pararius zoetermeer: 0",
-   "Pararius leiden: 7",
+   "Pararius leiden: 0",
    "Pararius dordrecht: 0",
    "Pararius capelle-aan-den-ijssel: 0",
    "Pararius barendrecht: 0",
-   "Pararius gouda: 3",
+   "Pararius gouda: 0",
    "Pararius alphen-aan-den-rijn: 0",
    "Pararius utrecht: 0",
-   "Pararius nieuwegein: 22",
+   "Pararius nieuwegein: 0",
    "Pararius houten: 0",
    "Pararius zeist: 0",
    "Pararius amersfoort: 0",
-   "Pararius sliedrecht: 1",
+   "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
    "Pararius amsterdam: 0",
    "Pararius amstelveen: 0",
@@ -9855,13 +9858,13 @@
    "Pararius ouderkerk-aan-de-amstel: 0",
    "Pararius weesp: 0",
    "Pararius hoofddorp: 0",
-   "Pararius nieuw-vennep: 22",
+   "Pararius nieuw-vennep: 0",
    "Pararius badhoevedorp: 0",
-   "Pararius haarlem: 1",
+   "Pararius haarlem: 0",
    "Pararius heemstede: 0",
    "Pararius zaandam: 0",
    "Pararius koog-aan-de-zaan: 0",
-   "Pararius purmerend: 16",
+   "Pararius purmerend: 0",
    "Pararius landsmeer: 0",
    "Pararius uithoorn: 0",
    "Pararius aalsmeer: 0",
@@ -9870,8 +9873,8 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 33 in regio",
-   "verrijkt: 4 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 30 in regio",
+   "verrijkt: 5 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
