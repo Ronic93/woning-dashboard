@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18T14:09+01:00",
+ "bijgewerkt": "2026-12-19T13:37+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,120 @@
  ],
  "nieuw": [
   {
+   "url": "https://ikwilhuren.nu/object/haarlem-2035ln-28-poeldijkweg-bb3d1247bb16c0e6db91e84b4c5b12ae/",
+   "titel": "Appartement Poeldijkweg 28",
+   "sub": "2035LN Haarlem",
+   "huur": 933.0,
+   "m2": "64 m²",
+   "interieur": "",
+   "plaats": "Haarlem",
+   "regio": "Amsterdam e.o.",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-19T13:37+01:00",
+   "geo": {
+    "lat": 52.36985,
+    "lon": 4.6535,
+    "match": "Poeldijkweg 28, 2035LN Haarlem",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 12.5,
+    "km": 18.8,
+    "min": 17,
+    "min_spits": 23,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 933.0,
+    "service": 75.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1008.0
+   },
+   "ruimte": {
+    "kamers": 3,
+    "slaapkamers": 2,
+    "m2": 64,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Romolenpolder-oost",
+    "gemeente": "Haarlem",
+    "lbm": 3.98,
+    "klasse": 5,
+    "onv": 3,
+    "soc": 5
+   },
+   "verdict": "twijfel",
+   "verdict_auto": true,
+   "lbm": 3.98,
+   "lbm_klasse": "Voldoende",
+   "review": "Buurt Romolenpolder-oost (Haarlem): Leefbaarometer Voldoende (3,98) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/amsterdam-1096dt-133-lindenhoeveweg-a43cb1c879814766763681f3803c4cb1/",
+   "titel": "Appartement Lindenhoeveweg 133",
+   "sub": "1096DT Amsterdam",
+   "huur": 960.0,
+   "m2": "47 m²",
+   "interieur": "",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-19T13:37+01:00",
+   "geo": {
+    "lat": 52.34069,
+    "lon": 4.92146,
+    "match": "Lindenhoeveweg 133, 1096DT Amsterdam",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 11.0,
+    "km": 18.3,
+    "min": 19,
+    "min_spits": 25,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 960.0,
+    "service": 56.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1016.0
+   },
+   "ruimte": {
+    "kamers": 2,
+    "slaapkamers": 1,
+    "m2": 46,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Weespertrekvaart",
+    "gemeente": "Amsterdam",
+    "lbm": 4.16,
+    "klasse": 7,
+    "onv": 5,
+    "soc": 6
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.16,
+   "lbm_klasse": "Goed",
+   "review": "Buurt Weespertrekvaart (Amsterdam): Leefbaarometer Goed (4,16) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://www.pararius.nl/appartement-te-huur/zeist/fcc0104a/anna-paulownalaan",
    "titel": "Appartement Anna Paulownalaan",
    "sub": "3708 HN Zeist (Kerckebosch)",
@@ -1124,7 +1238,8 @@
    "verdict_auto": true,
    "lbm": 4.18,
    "lbm_klasse": "Goed",
-   "review": "Buurt Dichterswijk (Utrecht): Leefbaarometer Goed (4,18) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Dichterswijk (Utrecht): Leefbaarometer Goed (4,18) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-19T13:37+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/utrecht/cfe49d27/loeff-berchmakerstraat",
@@ -1364,7 +1479,7 @@
    "lbm": 3.91,
    "lbm_klasse": "Zwak",
    "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-18T14:09+01:00"
+   "gezien": "2026-12-19T13:37+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/hilversum-1216sb-127-franciscusweg-c4ffc2e4b4414dea152ce228e2dad0ff/",
@@ -9708,176 +9823,58 @@
    "lbm_klasse": "Goed",
    "review": "Buurt Bovenveen noord (Leidschendam-Voorburg): Leefbaarometer Goed (4,15) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
    "gezien": "2026-11-18T08:57+01:00"
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/voorburg-2273xz-79-parkeerplaats-prinses-beatrixlaan-25329c3d9f6b96ef212ccb74e3552069/",
-   "titel": "Parkeerplaats Prinses Beatrixlaan 79",
-   "sub": "2273XZ Voorburg",
-   "huur": 70.0,
-   "m2": " m²",
-   "interieur": "",
-   "plaats": "Voorburg",
-   "regio": "Zuid-Holland",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-17T17:20+01:00",
-   "geo": {
-    "lat": 52.08295,
-    "lon": 4.35651,
-    "match": "Prinses Beatrixlaan, 2273XZ Voorburg",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 37.1,
-    "km": 42.6,
-    "min": 37,
-    "min_spits": 50,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 70.0,
-    "service": 15.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 85.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": null,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Bovenveen noord",
-    "gemeente": "Leidschendam-Voorburg",
-    "lbm": 4.15,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.15,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Bovenveen noord (Leidschendam-Voorburg): Leefbaarometer Goed (4,15) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-18T08:57+01:00"
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/11630866/schietbaanstraat",
-   "titel": "Appartement Schietbaanstraat 2 C",
-   "sub": "3014 ZX Rotterdam (Oude Westen)",
-   "huur": 1075.0,
-   "m2": "46 m²",
-   "interieur": "Gestoffeerd",
-   "plaats": "Rotterdam",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-17T08:57+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
-   "geo": {
-    "lat": 51.91609,
-    "lon": 4.46596,
-    "match": "Schietbaanstraat 2C, 3014ZX Rotterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 46.8,
-    "km": 60.7,
-    "min": 51,
-    "min_spits": 69,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1075.0,
-    "service": null,
-    "borg": 1075.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 2150.0,
-    "eerste_betaling": 2150.0,
-    "eerste_betaling_max": 3225.0
-   },
-   "ruimte": {
-    "kamers": 2,
-    "slaapkamers": 1,
-    "m2": 46,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Oude Westen",
-    "gemeente": "Rotterdam",
-    "lbm": 4.06,
-    "klasse": 6,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "twijfel",
-   "verdict_auto": true,
-   "lbm": 4.06,
-   "lbm_klasse": "Ruim voldoende",
-   "review": "Buurt Oude Westen (Rotterdam): Leefbaarometer Ruim voldoende (4,06) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-18T14:09+01:00",
-  "toegevoegd": 3,
+  "tijd": "2026-12-19T13:37+01:00",
+  "toegevoegd": 2,
   "log": [
-   "Pararius rotterdam: 30",
-   "Pararius den-haag: 30",
-   "Pararius rijswijk: 4",
-   "Pararius voorburg: 26",
+   "Pararius rotterdam: 0",
+   "Pararius den-haag: 0",
+   "Pararius rijswijk: 0",
+   "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
-   "Pararius delft: 27",
-   "Pararius schiedam: 2",
+   "Pararius delft: 0",
+   "Pararius schiedam: 0",
    "Pararius vlaardingen: 0",
    "Pararius zoetermeer: 0",
    "Pararius leiden: 0",
-   "Pararius dordrecht: 2",
-   "Pararius capelle-aan-den-ijssel: 2",
-   "Pararius barendrecht: 29",
-   "Pararius gouda: 4",
-   "Pararius alphen-aan-den-rijn: 2",
-   "Pararius utrecht: 20",
+   "Pararius dordrecht: 0",
+   "Pararius capelle-aan-den-ijssel: 0",
+   "Pararius barendrecht: 0",
+   "Pararius gouda: 0",
+   "Pararius alphen-aan-den-rijn: 0",
+   "Pararius utrecht: 0",
    "Pararius nieuwegein: 0",
    "Pararius houten: 0",
-   "Pararius zeist: 2",
-   "Pararius amersfoort: 4",
+   "Pararius zeist: 0",
+   "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
-   "Pararius amsterdam: 14",
-   "Pararius amstelveen: 22",
-   "Pararius diemen: 19",
-   "Pararius duivendrecht: 19",
+   "Pararius amsterdam: 0",
+   "Pararius amstelveen: 0",
+   "Pararius diemen: 0",
+   "Pararius duivendrecht: 0",
    "Pararius ouderkerk-aan-de-amstel: 0",
    "Pararius weesp: 0",
    "Pararius hoofddorp: 0",
-   "Pararius nieuw-vennep: 23",
+   "Pararius nieuw-vennep: 0",
    "Pararius badhoevedorp: 0",
-   "Pararius haarlem: 1",
+   "Pararius haarlem: 0",
    "Pararius heemstede: 0",
-   "Pararius zaandam: 2",
+   "Pararius zaandam: 0",
    "Pararius koog-aan-de-zaan: 0",
-   "Pararius purmerend: 16",
+   "Pararius purmerend: 0",
    "Pararius landsmeer: 0",
    "Pararius uithoorn: 0",
    "Pararius aalsmeer: 0",
    "Pararius abcoude: 0",
-   "Pararius muiden: 18",
+   "Pararius muiden: 0",
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 28 in regio",
-   "verrijkt: 3 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 32 in regio",
+   "verrijkt: 2 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
