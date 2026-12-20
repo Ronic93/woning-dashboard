@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19T13:37+01:00",
+ "bijgewerkt": "2026-12-20T13:43+01:00",
  "listings": [
   {
    "id": "1",
@@ -1008,7 +1008,8 @@
    "verdict_auto": true,
    "lbm": 3.98,
    "lbm_klasse": "Voldoende",
-   "review": "Buurt Romolenpolder-oost (Haarlem): Leefbaarometer Voldoende (3,98) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Romolenpolder-oost (Haarlem): Leefbaarometer Voldoende (3,98) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/amsterdam-1096dt-133-lindenhoeveweg-a43cb1c879814766763681f3803c4cb1/",
@@ -1065,7 +1066,8 @@
    "verdict_auto": true,
    "lbm": 4.16,
    "lbm_klasse": "Goed",
-   "review": "Buurt Weespertrekvaart (Amsterdam): Leefbaarometer Goed (4,16) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Weespertrekvaart (Amsterdam): Leefbaarometer Goed (4,16) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/zeist/fcc0104a/anna-paulownalaan",
@@ -1239,7 +1241,7 @@
    "lbm": 4.18,
    "lbm_klasse": "Goed",
    "review": "Buurt Dichterswijk (Utrecht): Leefbaarometer Goed (4,18) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-19T13:37+01:00"
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/utrecht/cfe49d27/loeff-berchmakerstraat",
@@ -1479,7 +1481,7 @@
    "lbm": 3.91,
    "lbm_klasse": "Zwak",
    "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-19T13:37+01:00"
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/hilversum-1216sb-127-franciscusweg-c4ffc2e4b4414dea152ce228e2dad0ff/",
@@ -3035,7 +3037,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-12-09T22:28+01:00",
-   "gezien": "2026-12-18T14:09+01:00",
+   "gezien": "2026-12-20T13:43+01:00",
    "geo": {
     "lat": 52.36353,
     "lon": 4.84013,
@@ -3095,7 +3097,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-12-09T22:28+01:00",
-   "gezien": "2026-12-18T14:09+01:00",
+   "gezien": "2026-12-20T13:43+01:00",
    "geo": {
     "lat": 52.35687,
     "lon": 4.81571,
@@ -4915,7 +4917,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-18T14:09+01:00"
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/f53e6727/august-allebeplein",
@@ -4975,7 +4977,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-18T14:09+01:00"
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/2bf20ef5/august-allebeplein",
@@ -5033,7 +5035,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-18T14:09+01:00"
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/3b04a939/august-allebeplein",
@@ -5093,7 +5095,7 @@
    "lbm": 4.03,
    "lbm_klasse": "Ruim voldoende",
    "review": "Buurt Overtoomse Veld-Zuid (Amsterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-18T14:09+01:00"
+   "gezien": "2026-12-20T13:43+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/76493911/elizabeth-cady-stantonplein",
@@ -7474,7 +7476,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-24T19:02+01:00",
-   "gezien": "2026-12-18T14:09+01:00",
+   "gezien": "2026-12-20T13:43+01:00",
    "geo": {
     "lat": 52.31582,
     "lon": 4.95259,
@@ -8832,7 +8834,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-18T16:53+01:00",
-   "gezien": "2026-12-18T14:09+01:00",
+   "gezien": "2026-12-20T13:43+01:00",
    "geo": {
     "lat": 52.3158,
     "lon": 4.95249,
@@ -9601,7 +9603,7 @@
    "regio": "Amsterdam e.o.",
    "bron": "Pararius",
    "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-12-18T14:09+01:00",
+   "gezien": "2026-12-20T13:43+01:00",
    "geo": {
     "lat": 52.31572,
     "lon": 4.95236,
@@ -9826,8 +9828,8 @@
   }
  ],
  "refresh": {
-  "tijd": "2026-12-19T13:37+01:00",
-  "toegevoegd": 2,
+  "tijd": "2026-12-20T13:43+01:00",
+  "toegevoegd": 0,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
@@ -9851,7 +9853,7 @@
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
-   "Pararius amsterdam: 0",
+   "Pararius amsterdam: 14",
    "Pararius amstelveen: 0",
    "Pararius diemen: 0",
    "Pararius duivendrecht: 0",
@@ -9874,7 +9876,7 @@
    "Pararius bussum: 0",
    "Pararius naarden: 0",
    "ikwilhuren: 32 in regio",
-   "verrijkt: 2 (bestemming Fokkerweg 300, Oude Meer)"
+   "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
