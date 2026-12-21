@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20T13:43+01:00",
+ "bijgewerkt": "2026-12-21T16:54+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,63 @@
  ],
  "nieuw": [
   {
+   "url": "https://ikwilhuren.nu/object/schiedam-3119xt-819-s-gravelandseweg-1cb5514f91c942249de08c432611b643/",
+   "titel": "Appartement 's-gravelandseweg 819",
+   "sub": "3119XT Schiedam",
+   "huur": 981.0,
+   "m2": "34 m²",
+   "interieur": "",
+   "plaats": "Schiedam",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-21T16:54+01:00",
+   "geo": {
+    "lat": 51.92083,
+    "lon": 4.40272,
+    "match": "'s-Gravelandseweg 819, 3119XT Schiedam",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 48.5,
+    "km": 61.3,
+    "min": 49,
+    "min_spits": 66,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 981.0,
+    "service": 90.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1071.0
+   },
+   "ruimte": {
+    "kamers": 2,
+    "slaapkamers": 1,
+    "m2": 34,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Hollandiabuurt",
+    "gemeente": "Schiedam",
+    "lbm": 4.03,
+    "klasse": 6,
+    "onv": 3,
+    "soc": 3
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.03,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Hollandiabuurt (Schiedam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://ikwilhuren.nu/object/haarlem-2035ln-28-poeldijkweg-bb3d1247bb16c0e6db91e84b4c5b12ae/",
    "titel": "Appartement Poeldijkweg 28",
    "sub": "2035LN Haarlem",
@@ -1067,7 +1124,7 @@
    "lbm": 4.16,
    "lbm_klasse": "Goed",
    "review": "Buurt Weespertrekvaart (Amsterdam): Leefbaarometer Goed (4,16) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-20T13:43+01:00"
+   "gezien": "2026-12-21T16:54+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/zeist/fcc0104a/anna-paulownalaan",
@@ -9767,69 +9824,11 @@
    "lbm_klasse": "Goed",
    "review": "Buurt Bovenveen noord (Leidschendam-Voorburg): Leefbaarometer Goed (4,15) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
    "gezien": "2026-11-18T08:57+01:00"
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/voorburg-2273xz-135-parkeerplaats-prinses-beatrixlaan-405ddc6f607d1353e679917ae296e621/",
-   "titel": "Parkeerplaats Prinses Beatrixlaan 135",
-   "sub": "2273XZ Voorburg",
-   "huur": 70.0,
-   "m2": " m²",
-   "interieur": "",
-   "plaats": "Voorburg",
-   "regio": "Zuid-Holland",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-17T17:20+01:00",
-   "geo": {
-    "lat": 52.08295,
-    "lon": 4.35651,
-    "match": "Prinses Beatrixlaan, 2273XZ Voorburg",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 37.1,
-    "km": 42.6,
-    "min": 37,
-    "min_spits": 50,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 70.0,
-    "service": 15.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 85.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": null,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Bovenveen noord",
-    "gemeente": "Leidschendam-Voorburg",
-    "lbm": 4.15,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.15,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Bovenveen noord (Leidschendam-Voorburg): Leefbaarometer Goed (4,15) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-18T08:57+01:00"
   }
  ],
  "refresh": {
-  "tijd": "2026-12-20T13:43+01:00",
-  "toegevoegd": 0,
+  "tijd": "2026-12-21T16:54+01:00",
+  "toegevoegd": 1,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
@@ -9853,7 +9852,7 @@
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
-   "Pararius amsterdam: 14",
+   "Pararius amsterdam: 0",
    "Pararius amstelveen: 0",
    "Pararius diemen: 0",
    "Pararius duivendrecht: 0",
@@ -9875,8 +9874,8 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 32 in regio",
-   "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 22 in regio",
+   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
