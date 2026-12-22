@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T16:54+01:00",
+ "bijgewerkt": "2026-12-22T15:27+01:00",
  "listings": [
   {
    "id": "1",
@@ -1124,7 +1124,7 @@
    "lbm": 4.16,
    "lbm_klasse": "Goed",
    "review": "Buurt Weespertrekvaart (Amsterdam): Leefbaarometer Goed (4,16) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-21T16:54+01:00"
+   "gezien": "2026-12-22T15:27+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/zeist/fcc0104a/anna-paulownalaan",
@@ -1834,7 +1834,7 @@
    "lbm": 3.82,
    "lbm_klasse": "Onvoldoende",
    "review": "Buurt Groenoord-Zuid (Schiedam): Leefbaarometer Onvoldoende (3,82) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-18T14:09+01:00"
+   "gezien": "2026-12-22T15:27+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/amsterdam-1025xl-1856-buikslotermeerplein-5dc729a2693ec38afbc812b530e2c5be/",
@@ -9827,8 +9827,8 @@
   }
  ],
  "refresh": {
-  "tijd": "2026-12-21T16:54+01:00",
-  "toegevoegd": 1,
+  "tijd": "2026-12-22T15:27+01:00",
+  "toegevoegd": 0,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
@@ -9836,7 +9836,7 @@
    "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
    "Pararius delft: 0",
-   "Pararius schiedam: 0",
+   "Pararius schiedam: 2",
    "Pararius vlaardingen: 0",
    "Pararius zoetermeer: 0",
    "Pararius leiden: 0",
@@ -9875,7 +9875,7 @@
    "Pararius bussum: 0",
    "Pararius naarden: 0",
    "ikwilhuren: 22 in regio",
-   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
+   "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
