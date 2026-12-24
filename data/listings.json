@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23T15:10+01:00",
+ "bijgewerkt": "2026-12-24T15:11+01:00",
  "listings": [
   {
    "id": "1",
@@ -953,6 +953,120 @@
   }
  ],
  "nieuw": [
+  {
+   "url": "https://ikwilhuren.nu/object/utrecht-3534bm-60-tussenbusstraat-308eb82dedaabedd69acd5515f2e6325/",
+   "titel": "Appartement Tussenbusstraat 60",
+   "sub": "3534BM Utrecht",
+   "huur": 987.0,
+   "m2": "55 m²",
+   "interieur": "",
+   "plaats": "Utrecht",
+   "regio": "Utrecht",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-24T15:11+01:00",
+   "geo": {
+    "lat": 52.10167,
+    "lon": 5.09056,
+    "match": "Tussenbusstraat 60, 3534BM Utrecht",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 29.6,
+    "km": 41.1,
+    "min": 37,
+    "min_spits": 50,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 987.0,
+    "service": 60.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1047.0
+   },
+   "ruimte": {
+    "kamers": 2,
+    "slaapkamers": 1,
+    "m2": 55,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Schepenbuurt, Cartesiusweg e.o.",
+    "gemeente": "Utrecht",
+    "lbm": 4.13,
+    "klasse": 7,
+    "onv": 5,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.13,
+   "lbm_klasse": "Goed",
+   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-432-delflandplein-dc1e53fdabdee504060a55242d521707/",
+   "titel": "Appartement Delflandplein 432",
+   "sub": "2624GD Delft",
+   "huur": 1033.0,
+   "m2": "43 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-24T15:11+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 432, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1033.0,
+    "service": 104.83,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1137.83
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 43,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
   {
    "url": "https://ikwilhuren.nu/object/schiedam-3119xt-819-s-gravelandseweg-1cb5514f91c942249de08c432611b643/",
    "titel": "Appartement 's-gravelandseweg 819",
@@ -9708,127 +9822,11 @@
    "lbm": 3.84,
    "lbm_klasse": "Zwak",
    "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/voorburg-2273xz-96-parkeerplaats-prinses-beatrixlaan-57d861a0725e825c1c15464825449bb4/",
-   "titel": "Parkeerplaats Prinses Beatrixlaan 96",
-   "sub": "2273XZ Voorburg",
-   "huur": 70.0,
-   "m2": " m²",
-   "interieur": "",
-   "plaats": "Voorburg",
-   "regio": "Zuid-Holland",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-17T17:20+01:00",
-   "geo": {
-    "lat": 52.08295,
-    "lon": 4.35651,
-    "match": "Prinses Beatrixlaan, 2273XZ Voorburg",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 37.1,
-    "km": 42.6,
-    "min": 37,
-    "min_spits": 50,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 70.0,
-    "service": 15.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 85.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": null,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Bovenveen noord",
-    "gemeente": "Leidschendam-Voorburg",
-    "lbm": 4.15,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.15,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Bovenveen noord (Leidschendam-Voorburg): Leefbaarometer Goed (4,15) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-18T08:57+01:00"
-  },
-  {
-   "url": "https://ikwilhuren.nu/object/voorburg-2273xz-97-parkeerplaats-prinses-beatrixlaan-53bfa1afa88675cc11acc5259b5431e6/",
-   "titel": "Parkeerplaats Prinses Beatrixlaan 97",
-   "sub": "2273XZ Voorburg",
-   "huur": 70.0,
-   "m2": " m²",
-   "interieur": "",
-   "plaats": "Voorburg",
-   "regio": "Zuid-Holland",
-   "bron": "ikwilhuren.nu",
-   "gevonden": "2026-11-17T17:20+01:00",
-   "geo": {
-    "lat": 52.08295,
-    "lon": 4.35651,
-    "match": "Prinses Beatrixlaan, 2273XZ Voorburg",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 37.1,
-    "km": 42.6,
-    "min": 37,
-    "min_spits": 50,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 70.0,
-    "service": 15.0,
-    "borg": 0.0,
-    "borg_bron": "advertentie (vast inkomen)",
-    "eenmalig": [],
-    "notities": [],
-    "eerste_betaling": 85.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": null,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Bovenveen noord",
-    "gemeente": "Leidschendam-Voorburg",
-    "lbm": 4.15,
-    "klasse": 7,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.15,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Bovenveen noord (Leidschendam-Voorburg): Leefbaarometer Goed (4,15) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-18T08:57+01:00"
   }
  ],
  "refresh": {
-  "tijd": "2026-12-23T15:10+01:00",
-  "toegevoegd": 0,
+  "tijd": "2026-12-24T15:11+01:00",
+  "toegevoegd": 2,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
@@ -9874,8 +9872,8 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 29 in regio",
-   "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 35 in regio",
+   "verrijkt: 2 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
