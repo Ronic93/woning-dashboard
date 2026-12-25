@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T15:11+01:00",
+ "bijgewerkt": "2026-12-25T15:09+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,63 @@
  ],
  "nieuw": [
   {
+   "url": "https://ikwilhuren.nu/object/utrecht-3534bm-256-tussenbusstraat-858efe179a4c275aa7e121b241d61721/",
+   "titel": "Appartement Tussenbusstraat 256",
+   "sub": "3534BM Utrecht",
+   "huur": 965.0,
+   "m2": "53 m²",
+   "interieur": "",
+   "plaats": "Utrecht",
+   "regio": "Utrecht",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-25T15:09+01:00",
+   "geo": {
+    "lat": 52.10102,
+    "lon": 5.09181,
+    "match": "Tussenbusstraat 256, 3534BM Utrecht",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 29.7,
+    "km": 41.2,
+    "min": 37,
+    "min_spits": 50,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 965.0,
+    "service": 60.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1025.0
+   },
+   "ruimte": {
+    "kamers": 2,
+    "slaapkamers": 1,
+    "m2": 53,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Schepenbuurt, Cartesiusweg e.o.",
+    "gemeente": "Utrecht",
+    "lbm": 4.13,
+    "klasse": 7,
+    "onv": 5,
+    "soc": 5
+   },
+   "verdict": "prima",
+   "verdict_auto": true,
+   "lbm": 4.13,
+   "lbm_klasse": "Goed",
+   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://ikwilhuren.nu/object/utrecht-3534bm-60-tussenbusstraat-308eb82dedaabedd69acd5515f2e6325/",
    "titel": "Appartement Tussenbusstraat 60",
    "sub": "3534BM Utrecht",
@@ -1008,7 +1065,8 @@
    "verdict_auto": true,
    "lbm": 4.13,
    "lbm_klasse": "Goed",
-   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-25T15:09+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/delft-2624gd-432-delflandplein-dc1e53fdabdee504060a55242d521707/",
@@ -1065,7 +1123,8 @@
    "verdict_auto": true,
    "lbm": 3.91,
    "lbm_klasse": "Zwak",
-   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-25T15:09+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/schiedam-3119xt-819-s-gravelandseweg-1cb5514f91c942249de08c432611b643/",
@@ -9762,71 +9821,11 @@
    "lbm": 4.38,
    "lbm_klasse": "Uitstekend",
    "review": "Buurt Boomberg (Hilversum): Leefbaarometer Uitstekend (4,38) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/89187596/elizabeth-cady-stantonplein",
-   "titel": "Appartement Elizabeth Cady Stantonplein 721",
-   "sub": "1102 BL Amsterdam (Amsterdamse Poort e.o.)",
-   "huur": 799.0,
-   "m2": "27 m²",
-   "interieur": "Gestoffeerd",
-   "plaats": "Amsterdam",
-   "regio": "Amsterdam e.o.",
-   "bron": "Pararius",
-   "gevonden": "2026-11-17T17:20+01:00",
-   "gezien": "2026-12-20T13:43+01:00",
-   "geo": {
-    "lat": 52.31572,
-    "lon": 4.95236,
-    "match": "Elizabeth Cady Stantonplein 721, 1102BL Amsterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 11.9,
-    "km": 15.8,
-    "min": 17,
-    "min_spits": 23,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 799.0,
-    "service": null,
-    "borg": 799.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 1598.0,
-    "eerste_betaling": 1598.0,
-    "eerste_betaling_max": 2397.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": 27,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "F-buurt",
-    "gemeente": "Amsterdam",
-    "lbm": 3.84,
-    "klasse": 4,
-    "onv": 2,
-    "soc": 3
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.84,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt F-buurt (Amsterdam): Leefbaarometer Zwak (3,84) – let op: veiligheid scoort zwak (overlast/criminaliteit), Bijlmer (Zuidoost): wisselend per straat, 's avonds minder prettig. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-24T15:11+01:00",
-  "toegevoegd": 2,
+  "tijd": "2026-12-25T15:09+01:00",
+  "toegevoegd": 1,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
@@ -9872,8 +9871,8 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 35 in regio",
-   "verrijkt: 2 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 30 in regio",
+   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
