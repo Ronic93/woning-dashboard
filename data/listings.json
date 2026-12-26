@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-25T15:09+01:00",
+ "bijgewerkt": "2026-12-26T14:32+01:00",
  "listings": [
   {
    "id": "1",
@@ -1008,7 +1008,8 @@
    "verdict_auto": true,
    "lbm": 4.13,
    "lbm_klasse": "Goed",
-   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-26T14:32+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/utrecht-3534bm-60-tussenbusstraat-308eb82dedaabedd69acd5515f2e6325/",
@@ -1066,7 +1067,7 @@
    "lbm": 4.13,
    "lbm_klasse": "Goed",
    "review": "Buurt Schepenbuurt, Cartesiusweg e.o. (Utrecht): Leefbaarometer Goed (4,13) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-25T15:09+01:00"
+   "gezien": "2026-12-26T14:32+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/delft-2624gd-432-delflandplein-dc1e53fdabdee504060a55242d521707/",
@@ -1124,7 +1125,7 @@
    "lbm": 3.91,
    "lbm_klasse": "Zwak",
    "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-25T15:09+01:00"
+   "gezien": "2026-12-26T14:32+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/schiedam-3119xt-819-s-gravelandseweg-1cb5514f91c942249de08c432611b643/",
@@ -9824,8 +9825,8 @@
   }
  ],
  "refresh": {
-  "tijd": "2026-12-25T15:09+01:00",
-  "toegevoegd": 1,
+  "tijd": "2026-12-26T14:32+01:00",
+  "toegevoegd": 0,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
@@ -9872,7 +9873,7 @@
    "Pararius bussum: 0",
    "Pararius naarden: 0",
    "ikwilhuren: 30 in regio",
-   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
+   "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
