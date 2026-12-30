@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-29T16:17+01:00",
+ "bijgewerkt": "2026-12-30T15:36+01:00",
  "listings": [
   {
    "id": "1",
@@ -953,6 +953,234 @@
   }
  ],
  "nieuw": [
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-278-delflandplein-003549844aa75f619e48d16728f100e2/",
+   "titel": "Appartement Delflandplein 278",
+   "sub": "2624GD Delft",
+   "huur": 29.06,
+   "m2": "35 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-30T15:36+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 278, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 29.06,
+    "service": 70.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 99.06
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 35,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-464-delflandplein-1f0ed7d3b3325511530bbb082abc7395/",
+   "titel": "Appartement Delflandplein 464",
+   "sub": "2624GD Delft",
+   "huur": 881.0,
+   "m2": "29 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-30T15:36+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 464, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 881.0,
+    "service": 70.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 951.0
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 29,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-194-delflandplein-1fe7d70898aafc2607f67fdb1796e9a7/",
+   "titel": "Appartement Delflandplein 194",
+   "sub": "2624GD Delft",
+   "huur": 1021.0,
+   "m2": "42 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-30T15:36+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 194, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1021.0,
+    "service": 70.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1091.0
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 42,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-76-delflandplein-8a114e30b7cf53e2be958764d0951ec1/",
+   "titel": "Appartement Delflandplein 76",
+   "sub": "2624GD Delft",
+   "huur": 1021.0,
+   "m2": "42 m²",
+   "interieur": "",
+   "plaats": "Delft",
+   "regio": "Zuid-Holland",
+   "bron": "ikwilhuren.nu",
+   "gevonden": "2026-12-30T15:36+01:00",
+   "geo": {
+    "lat": 51.99663,
+    "lon": 4.35381,
+    "match": "Delflandplein 76, 2624GD Delft",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 43.8,
+    "km": 50.3,
+    "min": 43,
+    "min_spits": 58,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1021.0,
+    "service": 70.0,
+    "borg": 0.0,
+    "borg_bron": "advertentie (vast inkomen)",
+    "eenmalig": [],
+    "notities": [],
+    "eerste_betaling": 1091.0
+   },
+   "ruimte": {
+    "kamers": 1,
+    "slaapkamers": 0,
+    "m2": 42,
+    "kamers_geschat": true
+   },
+   "buurt": {
+    "naam": "Roland Holstbuurt",
+    "gemeente": "Delft",
+    "lbm": 3.91,
+    "klasse": 4,
+    "onv": 4,
+    "soc": 4
+   },
+   "verdict": "afraden",
+   "verdict_auto": true,
+   "lbm": 3.91,
+   "lbm_klasse": "Zwak",
+   "review": "Buurt Roland Holstbuurt (Delft): Leefbaarometer Zwak (3,91) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/61db9fce/bredestraat",
    "titel": "Appartement Bredestraat",
@@ -9593,256 +9821,16 @@
    "lbm": 4.15,
    "lbm_klasse": "Goed",
    "review": "Buurt Liskwartier (Rotterdam): Leefbaarometer Goed (4,15) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/huis-te-huur/zaandam/5abfcd18/kraakstraat",
-   "titel": "Huis Kraakstraat",
-   "sub": "1503 BT Zaandam (Peldersveld West)",
-   "huur": 450.0,
-   "m2": "54 m²",
-   "interieur": "Kaal",
-   "plaats": "Zaandam",
-   "regio": "Amsterdam e.o.",
-   "bron": "Pararius",
-   "gevonden": "2026-11-20T08:50+01:00",
-   "gezien": "2026-12-29T16:17+01:00",
-   "geo": {
-    "lat": 52.44657,
-    "lon": 4.84374,
-    "match": "Kraakstraat, 1503BT Zaandam",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 17.9,
-    "km": 27.9,
-    "min": 27,
-    "min_spits": 37,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 450.0,
-    "service": null,
-    "borg": 450.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 900.0,
-    "eerste_betaling": 900.0,
-    "eerste_betaling_max": 1350.0
-   },
-   "ruimte": {
-    "kamers": 2,
-    "slaapkamers": 1,
-    "m2": 54,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Peldersveld West",
-    "gemeente": "Zaanstad",
-    "lbm": 3.87,
-    "klasse": 4,
-    "onv": 3,
-    "soc": 4
-   },
-   "verdict": "afraden",
-   "verdict_auto": true,
-   "lbm": 3.87,
-   "lbm_klasse": "Zwak",
-   "review": "Buurt Peldersveld West (Zaanstad): Leefbaarometer Zwak (3,87) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/den-haag/29e42e8e/fahrenheitstraat",
-   "titel": "Appartement Fahrenheitstraat 424 B",
-   "sub": "2561 EN Den Haag (Valkenboskwartier)",
-   "huur": 1020.0,
-   "m2": "63 m²",
-   "interieur": "Kaal",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-19T16:57+01:00",
-   "gezien": "2026-11-28T16:44+01:00",
-   "geo": {
-    "lat": 52.07604,
-    "lon": 4.27172,
-    "match": "Fahrenheitstraat 424B, 2561EN 's-Gravenhage",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 42.2,
-    "km": 49.5,
-    "min": 44,
-    "min_spits": 59,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 1020.0,
-    "service": null,
-    "borg": 1020.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 2040.0,
-    "eerste_betaling": 2040.0,
-    "eerste_betaling_max": 3060.0
-   },
-   "ruimte": {
-    "kamers": 3,
-    "slaapkamers": 2,
-    "m2": 63,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Valkenboskwartier",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 4.23,
-    "klasse": 8,
-    "onv": 3,
-    "soc": 3
-   },
-   "verdict": "aanrader",
-   "verdict_auto": true,
-   "lbm": 4.23,
-   "lbm_klasse": "Zeer goed",
-   "review": "Buurt Valkenboskwartier ('s-Gravenhage): Leefbaarometer Zeer goed (4,23) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/den-haag/2534ce13/stille-veerkade",
-   "titel": "Appartement Stille Veerkade",
-   "sub": "2512 BE Den Haag (Zuidwal)",
-   "huur": 994.0,
-   "m2": "54 m²",
-   "interieur": "Kaal",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-19T16:57+01:00",
-   "gezien": "2026-11-25T18:29+01:00",
-   "geo": {
-    "lat": 52.07409,
-    "lon": 4.31397,
-    "match": "Stille Veerkade, 2512BE 's-Gravenhage",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 40.0,
-    "km": 45.7,
-    "min": 38,
-    "min_spits": 51,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 994.0,
-    "service": null,
-    "borg": 994.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 1988.0,
-    "eerste_betaling": 1988.0,
-    "eerste_betaling_max": 2982.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": 54,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Zuidwal",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 4.18,
-    "klasse": 7,
-    "onv": 1,
-    "soc": 3
-   },
-   "verdict": "twijfel",
-   "verdict_auto": true,
-   "lbm": 4.18,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Zuidwal ('s-Gravenhage): Leefbaarometer Goed (4,18) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/den-haag/79dad862/groot-hertoginnelaan",
-   "titel": "Appartement Groot Hertoginnelaan",
-   "sub": "2517 ED Den Haag (Stadhoudersplantsoen)",
-   "huur": 848.0,
-   "m2": "35 m²",
-   "interieur": "Kaal",
-   "plaats": "Den Haag",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-19T16:57+01:00",
-   "geo": {
-    "lat": 52.08467,
-    "lon": 4.28117,
-    "match": "Groot Hertoginnelaan, 2517ED 's-Gravenhage",
-    "nauwkeurig": "postcode"
-   },
-   "rit": {
-    "hemelsbreed_km": 41.1,
-    "km": 49.0,
-    "min": 43,
-    "min_spits": 58,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 848.0,
-    "service": null,
-    "borg": 848.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 1696.0,
-    "eerste_betaling": 1696.0,
-    "eerste_betaling_max": 2544.0
-   },
-   "ruimte": {
-    "kamers": null,
-    "slaapkamers": null,
-    "m2": 35,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Stadhoudersplantsoen",
-    "gemeente": "'s-Gravenhage",
-    "lbm": 4.47,
-    "klasse": 9,
-    "onv": 5,
-    "soc": 4
-   },
-   "verdict": "aanrader",
-   "verdict_auto": true,
-   "lbm": 4.47,
-   "lbm_klasse": "Uitstekend",
-   "review": "Buurt Stadhoudersplantsoen ('s-Gravenhage): Leefbaarometer Uitstekend (4,47) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-11-21T15:50+01:00"
   }
  ],
  "refresh": {
-  "tijd": "2026-12-29T16:17+01:00",
-  "toegevoegd": 1,
+  "tijd": "2026-12-30T15:36+01:00",
+  "toegevoegd": 4,
   "log": [
    "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
-   "Pararius voorburg: 29",
+   "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
    "Pararius delft: 0",
    "Pararius schiedam: 0",
@@ -9852,12 +9840,12 @@
    "Pararius dordrecht: 0",
    "Pararius capelle-aan-den-ijssel: 0",
    "Pararius barendrecht: 0",
-   "Pararius gouda: 2",
-   "Pararius alphen-aan-den-rijn: 2",
-   "Pararius utrecht: 21",
+   "Pararius gouda: 0",
+   "Pararius alphen-aan-den-rijn: 0",
+   "Pararius utrecht: 0",
    "Pararius nieuwegein: 0",
    "Pararius houten: 0",
-   "Pararius zeist: 2",
+   "Pararius zeist: 0",
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
@@ -9879,12 +9867,12 @@
    "Pararius uithoorn: 0",
    "Pararius aalsmeer: 0",
    "Pararius abcoude: 0",
-   "Pararius muiden: 18",
+   "Pararius muiden: 0",
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 36 in regio",
-   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 30 in regio",
+   "verrijkt: 4 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
