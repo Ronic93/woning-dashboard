@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T15:36+01:00",
+ "bijgewerkt": "2026-12-31T15:47+01:00",
  "listings": [
   {
    "id": "1",
@@ -954,6 +954,65 @@
  ],
  "nieuw": [
   {
+   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/bc3b328f/zwart-janstraat",
+   "titel": "Appartement Zwart Janstraat",
+   "sub": "3035 AX Rotterdam (Oude Noorden)",
+   "huur": 1100.0,
+   "m2": "26 m²",
+   "interieur": "Gemeubileerd",
+   "plaats": "Rotterdam",
+   "regio": "Zuid-Holland",
+   "bron": "Pararius",
+   "gevonden": "2026-12-31T15:47+01:00",
+   "geo": {
+    "lat": 51.93374,
+    "lon": 4.47641,
+    "match": "Zwart Janstraat 108A-01, 3035AX Rotterdam",
+    "nauwkeurig": "adres"
+   },
+   "rit": {
+    "hemelsbreed_km": 44.8,
+    "km": 60.1,
+    "min": 50,
+    "min_spits": 68,
+    "bron": "OSRM",
+    "dest": [
+     52.28955927,
+     4.78308264
+    ]
+   },
+   "kosten": {
+    "huur": 1100.0,
+    "service": null,
+    "borg": 1100.0,
+    "borg_bron": "geschat",
+    "eenmalig": [],
+    "notities": [],
+    "borg_max": 2200.0,
+    "eerste_betaling": 2200.0,
+    "eerste_betaling_max": 3300.0
+   },
+   "ruimte": {
+    "kamers": null,
+    "slaapkamers": null,
+    "m2": 26,
+    "kamers_geschat": false
+   },
+   "buurt": {
+    "naam": "Oude Noorden",
+    "gemeente": "Rotterdam",
+    "lbm": 4.03,
+    "klasse": 6,
+    "onv": 2,
+    "soc": 3
+   },
+   "verdict": "twijfel",
+   "verdict_auto": true,
+   "lbm": 4.03,
+   "lbm_klasse": "Ruim voldoende",
+   "review": "Buurt Oude Noorden (Rotterdam): Leefbaarometer Ruim voldoende (4,03) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+  },
+  {
    "url": "https://ikwilhuren.nu/object/delft-2624gd-278-delflandplein-003549844aa75f619e48d16728f100e2/",
    "titel": "Appartement Delflandplein 278",
    "sub": "2624GD Delft",
@@ -1238,7 +1297,8 @@
    "verdict_auto": true,
    "lbm": 4.21,
    "lbm_klasse": "Zeer goed",
-   "review": "Buurt Stadsdriehoek (Rotterdam): Leefbaarometer Zeer goed (4,21) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
+   "review": "Buurt Stadsdriehoek (Rotterdam): Leefbaarometer Zeer goed (4,21) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
+   "gezien": "2026-12-31T15:47+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/4c82b2ed/katendrechtse-lagedijk",
@@ -1251,7 +1311,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-28T18:03+01:00",
-   "gezien": "2026-12-29T16:17+01:00",
+   "gezien": "2026-12-31T15:47+01:00",
    "geo": {
     "lat": 51.89096,
     "lon": 4.47234,
@@ -1309,7 +1369,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-28T18:03+01:00",
-   "gezien": "2026-12-29T16:17+01:00",
+   "gezien": "2026-12-31T15:47+01:00",
    "geo": {
     "lat": 51.89475,
     "lon": 4.50583,
@@ -1369,7 +1429,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-28T18:03+01:00",
-   "gezien": "2026-12-29T16:17+01:00",
+   "gezien": "2026-12-31T15:47+01:00",
    "geo": {
     "lat": 51.89475,
     "lon": 4.50583,
@@ -1489,7 +1549,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-28T18:03+01:00",
-   "gezien": "2026-12-29T16:17+01:00",
+   "gezien": "2026-12-31T15:47+01:00",
    "geo": {
     "lat": 51.89266,
     "lon": 4.517,
@@ -2834,7 +2894,7 @@
    "lbm": 4.15,
    "lbm_klasse": "Goed",
    "review": "Buurt Kerckebosch (Zeist): Leefbaarometer Goed (4,15) – geen rode vlaggen in de cijfers. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-29T16:17+01:00"
+   "gezien": "2026-12-31T15:47+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/amersfoort/7db8d8b8/hogeweg",
@@ -3072,7 +3132,7 @@
    "lbm": 4.21,
    "lbm_klasse": "Zeer goed",
    "review": "Buurt Stadsdriehoek (Rotterdam): Leefbaarometer Zeer goed (4,21) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-29T16:17+01:00"
+   "gezien": "2026-12-31T15:47+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/9112e8d4/franselaan",
@@ -3488,7 +3548,7 @@
    "lbm": 3.82,
    "lbm_klasse": "Onvoldoende",
    "review": "Buurt Groenoord-Zuid (Schiedam): Leefbaarometer Onvoldoende (3,82) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-28T18:03+01:00"
+   "gezien": "2026-12-31T15:47+01:00"
   },
   {
    "url": "https://ikwilhuren.nu/object/amsterdam-1025xl-1856-buikslotermeerplein-5dc729a2693ec38afbc812b530e2c5be/",
@@ -3679,7 +3739,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-15T03:22+01:00",
-   "gezien": "2026-12-28T18:03+01:00",
+   "gezien": "2026-12-31T15:47+01:00",
    "geo": {
     "lat": 51.91546,
     "lon": 4.46368,
@@ -3799,7 +3859,7 @@
    "regio": "Zuid-Holland",
    "bron": "Pararius",
    "gevonden": "2026-12-15T03:22+01:00",
-   "gezien": "2026-12-28T18:03+01:00",
+   "gezien": "2026-12-31T15:47+01:00",
    "geo": {
     "lat": 51.89842,
     "lon": 4.51093,
@@ -4380,7 +4440,7 @@
    "lbm": 3.89,
    "lbm_klasse": "Zwak",
    "review": "Buurt Bloemhof (Rotterdam): Leefbaarometer Zwak (3,89) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-28T18:03+01:00"
+   "gezien": "2026-12-31T15:47+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/7abeb76a/sternstraat",
@@ -4440,7 +4500,7 @@
    "lbm": 3.75,
    "lbm_klasse": "Onvoldoende",
    "review": "Buurt Carnisse (Rotterdam): Leefbaarometer Onvoldoende (3,75) – let op: veiligheid scoort zwak (overlast/criminaliteit). Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden).",
-   "gezien": "2026-12-28T18:03+01:00"
+   "gezien": "2026-12-31T15:47+01:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/cc2889fa/spinozaweg",
@@ -9761,79 +9821,19 @@
    "lbm": 4.28,
    "lbm_klasse": "Uitstekend",
    "review": "Buurt Pieterswijk (Leiden): Leefbaarometer Uitstekend (4,28) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/rotterdam/c48c2c62/willebrordusplein",
-   "titel": "Appartement Willebrordusplein 22 A",
-   "sub": "3037 TD Rotterdam (Liskwartier)",
-   "huur": 917.0,
-   "m2": "33 m²",
-   "interieur": "Gestoffeerd",
-   "plaats": "Rotterdam",
-   "regio": "Zuid-Holland",
-   "bron": "Pararius",
-   "gevonden": "2026-11-20T08:50+01:00",
-   "gezien": "2026-12-06T16:51+01:00",
-   "geo": {
-    "lat": 51.93727,
-    "lon": 4.47686,
-    "match": "Willebrordusplein 22A, 3037TD Rotterdam",
-    "nauwkeurig": "adres"
-   },
-   "rit": {
-    "hemelsbreed_km": 44.4,
-    "km": 60.5,
-    "min": 50,
-    "min_spits": 68,
-    "bron": "OSRM",
-    "dest": [
-     52.28955927,
-     4.78308264
-    ]
-   },
-   "kosten": {
-    "huur": 917.0,
-    "service": null,
-    "borg": 917.0,
-    "borg_bron": "geschat",
-    "eenmalig": [],
-    "notities": [],
-    "borg_max": 1834.0,
-    "eerste_betaling": 1834.0,
-    "eerste_betaling_max": 2751.0
-   },
-   "ruimte": {
-    "kamers": 2,
-    "slaapkamers": 1,
-    "m2": 33,
-    "kamers_geschat": false
-   },
-   "buurt": {
-    "naam": "Liskwartier",
-    "gemeente": "Rotterdam",
-    "lbm": 4.15,
-    "klasse": 7,
-    "onv": 3,
-    "soc": 3
-   },
-   "verdict": "prima",
-   "verdict_auto": true,
-   "lbm": 4.15,
-   "lbm_klasse": "Goed",
-   "review": "Buurt Liskwartier (Rotterdam): Leefbaarometer Goed (4,15) – let op: veiligheid onder het gemiddelde. Automatisch oordeel, check de straat zelf (Street View/'s avonds langsrijden)."
   }
  ],
  "refresh": {
-  "tijd": "2026-12-30T15:36+01:00",
-  "toegevoegd": 4,
+  "tijd": "2026-12-31T15:47+01:00",
+  "toegevoegd": 1,
   "log": [
-   "Pararius rotterdam: 0",
+   "Pararius rotterdam: 30",
    "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
    "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
    "Pararius delft: 0",
-   "Pararius schiedam: 0",
+   "Pararius schiedam: 2",
    "Pararius vlaardingen: 0",
    "Pararius zoetermeer: 0",
    "Pararius leiden: 0",
@@ -9845,7 +9845,7 @@
    "Pararius utrecht: 0",
    "Pararius nieuwegein: 0",
    "Pararius houten: 0",
-   "Pararius zeist: 0",
+   "Pararius zeist: 2",
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
@@ -9871,8 +9871,8 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 30 in regio",
-   "verrijkt: 4 (bestemming Fokkerweg 300, Oude Meer)"
+   "ikwilhuren: 32 in regio",
+   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
