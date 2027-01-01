@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T15:47+01:00",
+ "bijgewerkt": "2027-01-01T16:13+01:00",
  "listings": [
   {
    "id": "1",
@@ -9824,16 +9824,16 @@
   }
  ],
  "refresh": {
-  "tijd": "2026-12-31T15:47+01:00",
-  "toegevoegd": 1,
+  "tijd": "2027-01-01T16:13+01:00",
+  "toegevoegd": 0,
   "log": [
-   "Pararius rotterdam: 30",
+   "Pararius rotterdam: 0",
    "Pararius den-haag: 0",
    "Pararius rijswijk: 0",
    "Pararius voorburg: 0",
    "Pararius leidschendam: 0",
    "Pararius delft: 0",
-   "Pararius schiedam: 2",
+   "Pararius schiedam: 0",
    "Pararius vlaardingen: 0",
    "Pararius zoetermeer: 0",
    "Pararius leiden: 0",
@@ -9845,7 +9845,7 @@
    "Pararius utrecht: 0",
    "Pararius nieuwegein: 0",
    "Pararius houten: 0",
-   "Pararius zeist: 2",
+   "Pararius zeist: 0",
    "Pararius amersfoort: 0",
    "Pararius sliedrecht: 0",
    "Pararius spijkenisse: 0",
@@ -9872,7 +9872,7 @@
    "Pararius bussum: 0",
    "Pararius naarden: 0",
    "ikwilhuren: 32 in regio",
-   "verrijkt: 1 (bestemming Fokkerweg 300, Oude Meer)"
+   "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
  },
