@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T16:13+01:00",
+ "bijgewerkt": "2027-01-02T14:57+01:00",
  "listings": [
   {
    "id": "1",
@@ -9824,7 +9824,7 @@
   }
  ],
  "refresh": {
-  "tijd": "2027-01-01T16:13+01:00",
+  "tijd": "2027-01-02T14:57+01:00",
   "toegevoegd": 0,
   "log": [
    "Pararius rotterdam: 0",
@@ -9871,7 +9871,7 @@
    "Pararius hilversum: 0",
    "Pararius bussum: 0",
    "Pararius naarden: 0",
-   "ikwilhuren: 32 in regio",
+   "ikwilhuren: 31 in regio",
    "verrijkt: 0 (bestemming Fokkerweg 300, Oude Meer)"
   ],
   "door": "github"
